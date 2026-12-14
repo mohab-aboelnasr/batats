@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بطاطس محمرة</title>
+<meta name="claude:search" content="موقع عرض لمستثمرين لمشروع بطاطس محمرة: مكن بطاطس أوتوماتيك مُدار بالذكاء الاصطناعي بيشتغل زي ماكينة الـ ATM. الزائر يجرّب الطلب على شاشة المكنة بالسحب والإفلات والدفع واستلام العلبة، ويتفرج على شرح متحرك لجوه المكنة وخط سير إعادة التعبئة، وأفكار التغليف وحاسبة استثمار. تصميم مينيمال بخلفية سودا وأصفر وأحمر.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;500;700&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#000;--s1:#0b0b0b;--s2:#151515;--ln:#262626;--ink:#f4efe6;--mut:#9b958c;--y:#ffc93c;--r:#e5302a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3,.f{font-family:"Readex Pro",sans-serif;font-weight:700;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(32px,5vw,52px)}h3{font-size:21px}
+.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,3vw,32px)}
+section{padding-block:clamp(64px,10vw,128px);border-top:1px solid var(--ln)}
+.k{color:var(--y);font-weight:600;font-size:15px;margin-bottom:12px;display:block}
+.lead{color:var(--mut);font-size:18px;max-width:58ch;margin:16px 0 0}
+button{font:inherit;cursor:pointer;min-height:44px;border-radius:999px;border:0;padding:10px 20px;color:inherit}
+button:focus-visible,a:focus-visible,[data-k]:focus-visible,input:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+.note{font-size:13px;color:var(--mut)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="2.2" flood-color="#000" flood-opacity=".7"/></filter>
+ <symbol id="mark" viewBox="0 0 60 70"><rect x="4" y="14" width="13" height="50" rx="6.5" fill="#ffc93c"/><rect x="23.5" y="4" width="13" height="60" rx="6.5" fill="#ffc93c"/><rect x="43" y="14" width="13" height="50" rx="6.5" fill="#ffc93c"/><circle cx="49.5" cy="6" r="5.5" fill="#e5302a"/></symbol>
+</svg>
+
+<style>
+.nav{position:sticky;top:0;z-index:40;background:#000c;backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-family:"Readex Pro";font-weight:700;font-size:20px}
+.brand svg{width:26px;height:30px}
+.nav nav{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto}
+.nav nav a{color:var(--mut);text-decoration:none;padding:8px 12px;font-size:15px;white-space:nowrap}
+.nav nav a:hover{color:var(--ink)}
+.nav .inv{background:var(--y);color:#000;font-weight:600;text-decoration:none;padding:8px 16px;border-radius:99px;font-size:15px;white-space:nowrap}
+@media(max-width:860px){.nav nav{display:none}.nav .inv{margin-inline-start:auto}}
+
+.hero{border:0;padding-block:clamp(32px,6vw,72px) clamp(64px,8vw,104px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:900px;height:900px;left:-300px;top:-200px;background:radial-gradient(circle,#ffc93c1f,transparent 60%);pointer-events:none;animation:glow 7s ease-in-out infinite alternate}
+@keyframes glow{to{transform:translate(120px,80px)}}
+.hg{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:900px){.hg{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(42px,6.6vw,84px)}
+.hero h1 span{color:var(--y);display:block}
+.hero .lead{font-size:19px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.cta a{text-decoration:none;padding:12px 22px;border-radius:99px;font-weight:600}
+.cta .p{background:var(--y);color:#000}.cta .s{border:1px solid var(--ln);color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px;border-top:1px solid var(--ln);padding-top:20px}
+.stats b{display:block;font-family:"Readex Pro";font-size:clamp(28px,3.6vw,40px);color:var(--ink);line-height:1.1}
+.stats span{color:var(--mut);font-size:14px}
+.drop{display:inline-block;animation:drop 1s cubic-bezier(.3,1.4,.5,1) backwards}
+@keyframes drop{from{transform:translateY(-60px);opacity:0}}
+</style>
+<header class="nav"><div class="wrap">
+ <a class="brand" href="#top"><svg><use href="#mark"/></svg>بطاطس محمرة</a>
+ <nav><a href="#inside">جوه المكنة</a><a href="#refill">زي الـ ATM</a><a href="#ai">الـ AI</a><a href="#ideas">الأفكار</a><a href="#where">فين المكن</a><a href="#pack">التغليف</a></nav>
+ <a class="inv" href="#invest">للمستثمرين</a>
+</div></header>
+
+<style>
+.kiosk{position:relative;width:min(100%,460px);margin-inline:auto;background:linear-gradient(160deg,#1d1d1d,#0c0c0c 60%);border:1px solid #333;border-radius:34px;padding:14px;box-shadow:0 40px 80px -20px #ffc93c26,inset 0 1px 0 #ffffff14}
+.ktop{display:flex;align-items:center;justify-content:space-between;padding:6px 10px 12px;color:var(--mut);font-size:13px}
+.ktop .brand{font-size:15px}.ktop svg{width:18px;height:22px}
+.led{display:flex;align-items:center;gap:6px}.led i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 10px #3ddc84;animation:bl 2s infinite}
+@keyframes bl{50%{opacity:.35}}
+.scr{position:relative;background:#050505;border:1px solid #2a2a2a;border-radius:22px;min-height:560px;overflow:hidden;display:grid}
+.scr>[data-s]{grid-area:1/1;padding:16px;display:flex;flex-direction:column;gap:10px;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.scr>[data-s].on{opacity:1;visibility:visible}
+.kbase{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;padding:14px 6px 4px}
+.nfc{width:72px;height:72px;border-radius:18px;border:1px solid #333;display:grid;place-items:center;color:var(--mut);font-size:11px;text-align:center;line-height:1.2;position:relative}
+.nfc svg{width:30px;height:30px}
+.nfc.go{color:var(--y);border-color:var(--y)}.nfc.go::after{content:"";position:absolute;inset:-6px;border-radius:24px;border:2px solid var(--y);animation:pu 1s infinite}
+@keyframes pu{from{opacity:1;transform:scale(.9)}to{opacity:0;transform:scale(1.25)}}
+.slot{height:120px;border-radius:16px;background:#000;border:1px solid #333;position:relative;overflow:hidden;box-shadow:inset 0 12px 20px #000}
+.slot::before{content:"شباك الاستلام";position:absolute;inset:0;display:grid;place-items:center;color:#444;font-size:13px}
+.slot .door{position:absolute;inset:0;background:repeating-linear-gradient(0deg,#1b1b1b 0 8px,#222 8px 9px);transition:transform .8s cubic-bezier(.6,0,.2,1);z-index:2}
+.slot.open .door{transform:translateY(-100%)}
+.slot .out{position:absolute;inset:auto 0 -200px;display:grid;justify-items:center;transition:bottom 1s cubic-bezier(.2,1.2,.3,1) .4s;z-index:1}
+.slot.open .out{bottom:-38px}
+.slot .out img{width:130px!important;display:block}
+.slot.open{box-shadow:inset 0 0 30px #ffc93c55}
+
+.idle{justify-content:center;align-items:center;text-align:center}
+.idle svg{width:90px;height:105px}
+.idle .f{font-size:34px}
+.idle .bars rect{animation:fryup 1.6s ease-in-out infinite;transform-origin:bottom;transform-box:fill-box}
+.idle .bars rect:nth-child(2){animation-delay:.2s}.idle .bars rect:nth-child(3){animation-delay:.4s}
+@keyframes fryup{50%{transform:scaleY(.82)}}
+.big{background:var(--y);color:#000;font-family:"Readex Pro";font-weight:700;font-size:20px;padding:14px 28px}
+.ghostb{border:1px solid #333;background:none;color:var(--ink)}
+.idle .code{display:flex;gap:8px;margin-top:6px}
+.idle input{width:140px;font:inherit;font-size:18px;text-align:center;letter-spacing:.3em;background:#111;border:1px solid #333;color:var(--ink);border-radius:99px;min-height:44px}
+</style>
+
+<section class="hero" id="top">
+ <div class="wrap hg">
+  <div>
+   <span class="k drop">مطعم بطاطس كامل جوه مكنة</span>
+   <h1><span class="drop" style="animation-delay:.1s">بطاطس محمرة.</span><span class="drop" style="animation-delay:.25s;color:var(--ink)">بتتقلي لوحدها.</span></h1>
+   <p class="lead drop" style="animation-delay:.4s">مكنة أوتوماتيك بتشيل البطاطس متلّجة، وتقليها طازة على طلبك، وتسلّمها في علبة. بتشتغل 24 ساعة من غير موظف واقف، ويديرها الـ AI. وكل كام يوم حد بيعدّي يملاها، زي ماكينة الـ ATM بالظبط.</p>
+   <div class="cta drop" style="animation-delay:.55s"><a class="p" href="#kiosk">جرّب تطلب من المكنة</a><a class="s" href="#inside">شوف جوه المكنة</a></div>
+   <div class="stats">
+    <div><b>160</b><span>علبة في التعبئة الواحدة</span></div>
+    <div><b>‎2:30</b><span>دقيقة تقريباً من الطلب للاستلام</span></div>
+    <div><b>24/7</b><span>شغّالة من غير موظف</span></div>
+   </div>
+  </div>
+
+  <div class="kiosk" id="kiosk" aria-label="شاشة المكنة التجريبية">
+   <div class="ktop"><span class="brand"><svg><use href="#mark"/></svg>بطاطس محمرة</span><span class="led"><i></i>متصلة · الـ AI شغّال</span></div>
+   <div class="scr" id="scr">
+
+    <div data-s="idle" class="idle on">
+     <svg viewBox="0 0 60 70" class="bars"><g><rect x="4" y="14" width="13" height="50" rx="6.5" fill="#ffc93c"/><rect x="23.5" y="4" width="13" height="60" rx="6.5" fill="#ffc93c"/><rect x="43" y="14" width="13" height="50" rx="6.5" fill="#ffc93c"/></g><circle cx="49.5" cy="6" r="5.5" fill="#e5302a"/></svg>
+     <div class="f">جعان؟</div>
+     <p style="margin:0;color:var(--mut)">اعمل علبتك على الشاشة، وادفع، واستلمها سخنة من الشباك اللي تحت.</p>
+     <button class="big" id="start">المس للبدء</button>
+     <span class="note" style="margin-top:14px">طلبت من الموبايل؟ اسحب طلبك بالكود</span>
+     <div class="code"><input id="pin" inputmode="numeric" maxlength="4" placeholder="••••" aria-label="كود الطلب"><button class="ghostb" id="pinb">اسحب</button></div>
+    </div>
+
+<style>
+.bld .sz{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:#111;border-radius:99px;padding:4px}
+.bld .sz button{min-height:38px;padding:4px;font-size:14px;color:var(--mut)}
+.bld .sz button[aria-pressed=true]{background:var(--ink);color:#000;font-weight:600}
+.fr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;background:linear-gradient(#202020,#141414);border:1px solid #2c2c2c;border-radius:16px;padding:8px 6px 6px;position:relative}
+.fr::after{content:"";position:absolute;inset:auto 8px 4px;height:6px;border-radius:3px;background:linear-gradient(90deg,#ff8a00,#ffc93c,#ff8a00);filter:blur(3px);opacity:.6;animation:oil 1.4s infinite alternate}
+@keyframes oil{to{opacity:.25}}
+[data-k]{touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;text-align:center;border-radius:12px;padding:2px;transition:transform .2s}
+[data-k]:hover{transform:translateY(-3px)}
+[data-k] svg{display:block;width:100%;height:auto;pointer-events:none}
+[data-k] span{display:block;font-size:12px;line-height:1.25;color:var(--mut);pointer-events:none}
+[data-k].lift{animation:lift .5s}
+@keyframes lift{40%{transform:translateY(-12px) rotate(-5deg)}}
+.zone{position:relative;flex:1;min-height:190px;border-radius:18px;background:radial-gradient(ellipse at 50% 100%,#ffc93c1a,transparent 65%);display:grid;place-items:end center;border:1px dashed transparent;transition:border-color .2s}
+.zone.hot{border-color:var(--y)}
+.zone{place-items:center}
+.zone canvas{width:min(100%,310px);aspect-ratio:1;display:block}
+[data-k] canvas{width:100%;height:auto;display:block;pointer-events:none}
+.zone{background:radial-gradient(circle at 50% 45%,#2a2016 0,#0d0a08 55%,#050505 80%)}
+.zone .pop{animation:pop .35s}
+.dn{animation:dn .45s cubic-bezier(.3,1.5,.5,1) backwards;transform-box:fill-box;transform-origin:center}
+@keyframes dn{from{transform:scale(1.4) translateY(-20px);opacity:0}}
+@keyframes pop{50%{transform:scale(1.04) translateY(-4px)}}
+.tb{display:flex;gap:4px}
+.tb button{min-height:36px;padding:4px 12px;font-size:14px;color:var(--mut);background:none;border:1px solid transparent}
+.tb button[aria-selected=true]{border-color:#3a3a3a;color:var(--ink)}
+.pn{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;min-height:84px}
+.pn[hidden]{display:none}
+.ex{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ex button{border-radius:14px;background:#111;border:1px solid #2a2a2a;font-size:13px;line-height:1.3;padding:8px;text-align:start;display:grid;gap:2px;color:var(--ink)}
+.ex button small{color:var(--mut);font-size:12px}
+.ex button[aria-pressed=true]{border-color:var(--y);background:#ffc93c14}
+.sum{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border-top:1px solid #222;padding-top:10px}
+.sum small{color:var(--mut);font-size:12px;display:block}
+.sum strong{font-family:"Readex Pro";font-size:18px;color:var(--y);display:block;line-height:1.2}
+.sum .pay{background:var(--y);color:#000;font-weight:700;padding:10px 18px;white-space:nowrap}
+.sum .pay:disabled{opacity:.35;cursor:not-allowed}
+.mt{display:flex;gap:12px;font-size:12px;color:var(--mut)}
+.mt span{display:flex;align-items:center;gap:5px}.mt i{display:block;width:44px;height:5px;border-radius:3px;background:#222;overflow:hidden}.mt i b{display:block;height:100%;transition:width .4s}
+#hint{margin:0;font-size:13px;color:var(--y);min-height:1.3em}
+#hint.warn{animation:shk .4s}
+@keyframes shk{25%{transform:translateX(5px)}75%{transform:translateX(-5px)}}
+.dz{stroke-dasharray:1;stroke-dashoffset:1;animation:dz .7s forwards ease-out}@keyframes dz{to{stroke-dashoffset:0}}
+.sp{animation:sp .6s backwards}@keyframes sp{from{transform:translateY(-30px);opacity:0}}
+.ghost{position:fixed;left:0;top:0;width:72px;pointer-events:none;z-index:80;filter:drop-shadow(0 12px 10px #000a)}
+.ghost svg{width:100%;display:block}.ghost.shake svg{animation:gs .18s infinite}@keyframes gs{50%{transform:rotate(14deg) translateY(-3px)}}
+.ghost.squeeze svg{animation:sq .5s infinite}@keyframes sq{50%{transform:scaleX(.88)}}
+.tools{display:flex;gap:6px;position:absolute;top:8px;inset-inline-end:8px}
+.tools button{min-height:34px;padding:2px 10px;font-size:12px;background:#111;border:1px solid #2a2a2a;color:var(--mut)}
+.tools button:disabled{opacity:.3}
+</style>
+    <div data-s="build" class="bld">
+     <div class="sz" role="group" aria-label="حجم العلبة"><button data-z="s">صغيرة · 40</button><button data-z="m" aria-pressed="true">وسط · 60</button><button data-z="l">كبيرة · 80</button></div>
+     <div class="fr" id="fr" aria-label="القلاية"></div>
+     <div class="zone" id="zone"><canvas id="cv" aria-label="العلبة من فوق"></canvas><div class="tools"><button id="undo" disabled>تراجع</button><button id="clr" disabled>فضّي</button><button id="opn" hidden>افتح العلبة</button></div></div>
+     <p id="hint" aria-live="polite">اسحب بطاطس من القلاية للعلبة. الصوص والتوابل امسكهم وحرّكهم فوق العلبة بإيدك.</p>
+     <div class="tb" role="tablist"><button role="tab" aria-selected="true" data-t="sauces">صوص</button><button role="tab" aria-selected="false" data-t="spices">توابل</button><button role="tab" aria-selected="false" data-t="extras">إضافات</button></div>
+     <div class="pn" id="sauces"></div><div class="pn" id="spices" hidden></div>
+     <div class="pn ex" id="extras" hidden>
+      <button data-x="st" aria-pressed="true"><b>استيكر باسمك</b><small>مجاناً</small></button>
+      <button data-x="pk" aria-pressed="false"><b>علبة الجيب</b><small>جيب للصوص · 5 ج</small></button>
+      <button data-x="mx" aria-pressed="false"><b>لمسة مفاجأة</b><small>الـ AI يختار · 10 ج</small></button>
+     </div>
+     <div class="mt"><span>قرمشة<i><b id="mc" style="background:#ffc93c;width:0"></b></i></span><span>حراقة<i><b id="mh" style="background:#e5302a;width:0"></b></i></span></div>
+     <div class="sum"><div><small>الـ AI سمّى خلطتك</small><strong id="nm">مستني أول غرفة</strong></div><button class="pay" id="pay" disabled>ادفع 60 ج</button></div>
+    </div>
+
+<style>
+.pay-s{justify-content:center;text-align:center}
+.pay-s .tot{font-family:"Readex Pro";font-size:52px;font-weight:700;line-height:1}
+.pay-s .opts{display:grid;gap:8px;margin-top:10px}
+.pay-s .opts button{display:flex;align-items:center;gap:12px;background:#111;border:1px solid #2a2a2a;border-radius:16px;padding:12px 16px;text-align:start}
+.pay-s .opts svg{width:28px;height:28px;flex:none;color:var(--y)}
+.pay-s .opts b{display:block}.pay-s .opts small{color:var(--mut)}
+.qr{width:170px;height:170px;margin:8px auto;background:#fff;border-radius:12px;padding:10px;display:grid;grid-template-columns:repeat(21,1fr)}
+.qr i{background:#000}.qr i.w{background:none}
+.wait{display:grid;justify-items:center;gap:12px}
+.spin{width:54px;height:54px;border-radius:50%;border:3px solid #222;border-top-color:var(--y);animation:rot .8s linear infinite}
+@keyframes rot{to{transform:rotate(1turn)}}
+.okc{width:64px;height:64px;border-radius:50%;background:#3ddc84;display:grid;place-items:center;animation:pop .4s}
+.prep{justify-content:center}
+.ring{position:relative;width:150px;height:150px;margin:0 auto 8px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring b{font-family:"Readex Pro";font-size:40px;line-height:1}
+.ring small{color:var(--mut);font-size:12px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.steps li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:center;color:#555;font-size:14px;transition:color .3s}
+.steps li i{width:18px;height:18px;border-radius:50%;border:2px solid #333;display:block}
+.steps li.now{color:var(--ink)}.steps li.now i{border-color:var(--y);border-top-color:transparent;animation:rot .8s linear infinite}
+.steps li.ok{color:var(--mut)}.steps li.ok i{background:var(--y);border-color:var(--y)}
+.done{justify-content:center;text-align:center;align-items:center}
+.done .f{font-size:30px}
+.stk{background:#fff;color:#000;border-radius:14px;padding:14px;width:min(100%,280px);display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:10px;text-align:start;transform:rotate(-2deg);box-shadow:0 10px 30px #0008}
+.stk b{font-family:"Readex Pro";font-size:20px;line-height:1.15;display:block}
+.stk small{font-size:11px;color:#555;display:block}
+.stk .q{display:grid;grid-template-columns:repeat(9,1fr);aspect-ratio:1}.stk .q i{background:#000}.stk .q i.w{background:none}
+.done .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.gift{background:#111;border:1px solid #2a2a2a;border-radius:16px;padding:12px;font-size:14px;width:100%}
+.gift b{font-family:"Readex Pro";font-size:26px;color:var(--y);letter-spacing:.15em;display:block}
+</style>
+    <div data-s="pay" class="pay-s">
+     <span class="note">الإجمالي</span>
+     <div class="tot" id="ptot">0 ج</div>
+     <div id="popts" class="opts">
+      <button data-p="nfc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a8 8 0 0 1 0 8M10 6a12 12 0 0 1 0 12M14 4a16 16 0 0 1 0 16"/></svg><span><b>كارت أو موبايل</b><small>قرّبه من الدايرة اللي تحت الشاشة</small></span></button>
+      <button data-p="qr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v7M14 20h3"/></svg><span><b>انستاباي</b><small>امسح الكود من تطبيق البنك</small></span></button>
+      <button data-p="wal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg><span><b>محفظة موبايل</b><small>هيوصلك طلب دفع على رقمك</small></span></button>
+     </div>
+     <div id="pw" class="wait" hidden></div>
+     <button class="ghostb" id="back" style="margin-top:12px;align-self:center">رجوع للعلبة</button>
+     <span class="note">دفع تجريبي، مفيش فلوس بتتخصم.</span>
+    </div>
+
+    <div data-s="prep" class="prep">
+     <div class="ring"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" stroke="#1d1d1d" stroke-width="6" fill="none"/><circle id="rg" cx="50" cy="50" r="44" stroke="#ffc93c" stroke-width="6" fill="none" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg><div><b id="cd">0</b><small>ثانية في الحقيقة</small></div></div>
+     <ul class="steps" id="steps"></ul>
+     <span class="note" style="text-align:center">العرض هنا متسرّع. في المكنة الحقيقية العلبة بتاخد حوالي دقيقتين ونص.</span>
+    </div>
+
+    <div data-s="done" class="done">
+     <div class="f">اسحب علبتك من تحت</div>
+     <span class="note" id="ono"></span>
+     <div class="stk"><div><small>اسم الخلطة</small><b id="snm"></b><small id="sds"></small></div><div class="q" id="sq"></div></div>
+     <div class="gift" id="gift" hidden></div>
+     <div class="row"><button class="big" id="again" style="font-size:16px;padding:10px 20px">اطلب تاني</button><button class="ghostb" id="gb">ابعتها هدية لصاحبك</button></div>
+    </div>
+
+   </div>
+   <div class="kbase">
+    <div class="nfc" id="nfc"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a8 8 0 0 1 0 8M10 6a12 12 0 0 1 0 12M14 4a16 16 0 0 1 0 16"/></svg><br>ادفع هنا</div></div>
+    <div class="slot" id="slot"><div class="door"></div><div class="out" id="out"></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.inside .hd{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.player{margin-top:40px;background:var(--s1);border:1px solid var(--ln);border-radius:28px;overflow:hidden}
+.stage{position:relative;aspect-ratio:16/10;background:radial-gradient(ellipse at 50% 40%,#161616,#050505)}
+.stage svg{width:100%;height:100%;display:block}
+.pt rect.bx{transition:opacity .5s,stroke .5s;opacity:.28;stroke:#3a3a3a}
+.pt.on rect.bx{opacity:1;stroke:#ffc93c}
+.pt text{font:600 13px "IBM Plex Sans Arabic";fill:#8b857c;transition:fill .5s}
+.pt.on text{fill:#fff}
+#por{transition:transform 1.1s cubic-bezier(.6,0,.3,1)}
+#por rect{transition:fill .8s}
+.cap{position:absolute;inset:auto 0 0;padding:clamp(14px,3vw,28px);background:linear-gradient(transparent,#000 70%);pointer-events:none}
+.cap b{display:block;font-family:"Readex Pro";font-size:clamp(20px,3vw,30px);line-height:1.2}
+.cap span{color:#c9c2b8;font-size:clamp(14px,1.8vw,17px);display:block;max-width:62ch}
+.ctl{display:flex;align-items:center;gap:14px;padding:14px 18px;border-top:1px solid var(--ln)}
+.ctl #pp{width:44px;height:44px;padding:0;background:var(--ink);color:#000;display:grid;place-items:center;flex:none}
+.segs{flex:1;display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.segs button{min-height:20px;padding:8px 0;background:none;border-radius:0}
+.segs i{display:block;height:4px;border-radius:2px;background:#262626;overflow:hidden}
+.segs i b{display:block;height:100%;width:0;background:var(--y)}
+.ctl .t{font-size:13px;color:var(--mut);white-space:nowrap}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:24px;overflow:hidden;margin-top:32px}
+.parts div{background:var(--bg);padding:22px}
+.parts h3{font-size:18px;margin-bottom:4px}
+.parts h3 em{font-style:normal;color:var(--y);font-size:13px;font-family:"IBM Plex Sans Arabic";font-weight:600;margin-inline-start:6px}
+.parts p{margin:0;color:var(--mut);font-size:15px}
+</style>
+<section class="inside" id="inside">
+ <div class="wrap">
+  <div class="hd rv"><div><span class="k">جوه المكنة</span><h2>من الفريزر لإيدك<br>في دقيقتين ونص.</h2></div><p class="lead">اتفرج على رحلة العلبة جوه المكنة. كل جزء بينوّر لما الدور ييجي عليه، وتقدر تدوس على أي مرحلة تروحلها.</p></div>
+  <div class="player rv">
+   <div class="stage"><svg id="xs" viewBox="0 0 640 400" role="img" aria-label="قطاع في المكنة"></svg>
+    <div class="cap"><b id="ct"></b><span id="cx"></span></div></div>
+   <div class="ctl"><button id="pp" aria-label="تشغيل"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path id="ppi" d="M7 4l13 8-13 8z"/></svg></button><div class="segs" id="segs"></div><span class="t" id="tm">0:00</span></div>
+  </div>
+  <div class="parts rv">
+   <div><h3>الفريزر <em>-18°</em></h3><p>بيشيل حوالي 25 كيلو بطاطس متلّجة، يعني حوالي 160 علبة في التعبئة الواحدة.</p></div>
+   <div><h3>ميزان الحصة</h3><p>بيوزن حصة كل علبة بالظبط ويستناها في منطقة متبردة لحد ما القلاية تفضى.</p></div>
+   <div><h3>القلاية المقفولة <em>175–185°</em></h3><p>قلي من 90 لـ 145 ثانية حسب النوع، وباب مزدوج بيفصل الجزء السخن عن الفريزر والصوصات والشاشة.</p></div>
+   <div><h3>رشّاش التوابل</h3><p>بيرش التتبيلة اللي اخترتها بالجرام، وبيقلّب العلبة علشان التتبيلة تتوزع.</p></div>
+   <div><h3>تلاجة الصوصات</h3><p>أكياس صوص متبردة على مضخات، كل ضغطة بكمية محسوبة، فمفيش هدر.</p></div>
+   <div><h3>العلب والاستيكر <em>إضافتنا</em></h3><p>موزّع علب، وطابعة حرارية صغيرة بتطبع اسم خلطتك وكود QR على الاستيكر.</p></div>
+   <div><h3>الشاشة والدفع</h3><p>شاشة لمس، وقارئ NFC للكروت والموبايلات، وكود انستاباي، ومحافظ الموبايل.</p></div>
+   <div><h3>الأمان والريحة</h3><p>فلتر شفط للدخان والريحة، ونظام إطفاء أوتوماتيك، وخزان للزيت المستعمل.</p></div>
+   <div><h3>المخ <em>AI</em></h3><p>كنترولر متصل بالإنترنت بشريحة 4G، وحساسات للحرارة والمخزون وجودة الزيت، وكاميرا بتراجع شكل العلبة قبل ما تطلع.</p></div>
+  </div>
+  <p class="note rv" style="margin-top:14px">الأرقام الفنية (السعة، الحرارة، زمن القلي) من مواصفات مكن بطاطس أوتوماتيك موجود في السوق. الطابعة والكاميرا والحساسات إضافات مقترحة.</p>
+ </div>
+</section>
+
+<style>
+.refill .g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start;margin-top:40px}
+@media(max-width:900px){.refill .g{grid-template-columns:1fr}}
+.map{background:var(--s1);border:1px solid var(--ln);border-radius:28px;padding:10px;position:relative}
+.map svg{width:100%;height:auto;display:block}
+.map text{font:600 12px "IBM Plex Sans Arabic";fill:#9b958c}
+#route{fill:none;stroke:#ffc93c;stroke-width:2.5;stroke-dasharray:6 6;opacity:.9}
+.mst{position:absolute;top:18px;inset-inline-start:18px;display:flex;align-items:center;gap:8px;font-size:14px;background:#000c;padding:6px 12px;border-radius:99px;border:1px solid var(--ln)}
+.mst i{width:8px;height:8px;border-radius:50%;background:var(--y);animation:bl 1.2s infinite}
+.vis{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.vis li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--ln)}
+.vis li b{font-family:"Readex Pro";color:var(--y);font-size:15px}
+.vis li span{color:var(--mut);font-size:15px}
+.vis li strong{color:var(--ink);display:block;font-weight:600}
+.calcx{margin-top:24px;padding:20px;border-radius:22px;background:var(--s2)}
+.calcx b{font-family:"Readex Pro";font-size:34px;color:var(--y)}
+</style>
+<section class="refill" id="refill">
+ <div class="wrap">
+  <div class="rv"><span class="k">التشغيل</span><h2>زي ماكينة الـ ATM بالظبط.</h2>
+  <p class="lead">البنك مش بيقعّد موظف جنب كل ماكينة فلوس. في عربية بتعدّي تملاها في ميعادها. إحنا نفس الفكرة: المكنة بتبلّغ لوحدها بالمخزون، والـ AI بيحدد مين محتاج يتملا ويرتب خط سير الفني، فالمكنة عمرها ما تفضى.</p></div>
+  <div class="g">
+   <div class="map rv"><span class="mst"><i></i><span id="ms">المكن بتبيع…</span></span><svg id="mp" viewBox="0 0 600 380" role="img" aria-label="خريطة خط سير إعادة التعبئة"></svg></div>
+   <div class="rv">
+    <h3>في كل زيارة (حوالي 20 دقيقة)</h3>
+    <ul class="vis">
+     <li><b>البطاطس</b><span><strong>كرتونة متلّجة جديدة</strong>من عربية مبردة، والقديم بيتقلب الأول.</span></li>
+     <li><b>الزيت</b><span><strong>فلترة أو تغيير</strong>حسب قراءة حساس الجودة، والمستعمل بيتسحب في جراكن.</span></li>
+     <li><b>الصوص</b><span><strong>تبديل الأكياس</strong>اللي قربت تخلص بس، الـ AI عارف كل واحد فاضل فيه قد إيه.</span></li>
+     <li><b>العلب</b><span><strong>تزويد العلب ورول الاستيكر</strong></span></li>
+     <li><b>النضافة</b><span><strong>دورة تعقيم</strong>وصورة قبل وبعد بتترفع على السيستم.</span></li>
+    </ul>
+    <div class="calcx">لو المكنة بتبيع 80 علبة في اليوم، يبقى الـ 160 علبة بيكفوا يومين، فالزيارة كل يومين تقريباً، وفني واحد يقدر يغطي <b>8</b> مكن في خط سير واحد.<div class="note" style="margin-top:6px">مثال للتوضيح، والأرقام الفعلية بتتحدد بعد التجربة.</div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.ai .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin-top:40px}
+.ai .c{border:1px solid var(--ln);border-radius:24px;padding:24px;background:var(--s1);position:relative;overflow:hidden}
+.ai .c::after{content:"";position:absolute;width:160px;height:160px;inset:auto -60px -60px auto;background:radial-gradient(circle,#ffc93c22,transparent 70%)}
+.ai .c svg{width:36px;height:36px;color:var(--y);margin-bottom:14px}
+.ai .c p{margin:6px 0 0;color:var(--mut);font-size:15px}
+</style>
+<section class="ai" id="ai">
+ <div class="wrap">
+  <div class="rv"><span class="k">الـ AI</span><h2>المدير اللي مبينامش.</h2><p class="lead">كل مكنة بتبعت بياناتها لحظة بلحظة لمخ واحد في السحابة. هو اللي بيقرر، والإنسان بينفّذ بس.</p></div>
+  <div class="g">
+   <div class="c rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/></svg><h3>توقع الطلب</h3><p>من المبيعات والجو ومواعيد الماتشات والامتحانات والإجازات، بيعرف كل مكنة هتبيع قد إيه بكرة.</p></div>
+   <div class="c rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a4 4 0 0 0 0-8h-4a4 4 0 0 1 0-8h6"/></svg><h3>خط سير الفني</h3><p>بيرتب الزيارات قبل ما أي مكنة تخلص، ويختار أقصر طريق، زي شركات تعبئة الـ ATM.</p></div>
+   <div class="c rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2v6M12 22a6 6 0 0 0 6-6c0-4-6-8-6-8s-6 4-6 8a6 6 0 0 0 6 6z"/></svg><h3>جودة الزيت</h3><p>الحساس بيقيس الزيت، والـ AI بيقرر امتى يتفلتر وامتى يتغير، فالطعم ثابت والتكلفة أقل.</p></div>
+   <div class="c rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><h3>صيانة قبل العطل</h3><p>بيلاحظ لو موتور بيسخن أو حرارة القلاية بتتأخر توصل، ويبعت الفني قبل ما المكنة تقف.</p></div>
+   <div class="c rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/></svg><h3>عين على كل علبة</h3><p>كاميرا جوه المكنة بتراجع لون البطاطس وكميتها قبل التسليم. لو في حاجة غلط، العلبة بتتعاد.</p></div>
+   <div class="c rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v12H8l-4 4z"/></svg><h3>بيكلّم الزباين</h3><p>بيسمّي الخلطات، ويقترح على الشاشة حسب الوقت والجو، ويرد على الواتساب بالعامية.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.ideas .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);border-radius:28px;overflow:hidden;margin-top:40px}
+.ideas .g div{background:var(--bg);padding:28px;transition:background .3s}
+.ideas .g div:hover{background:var(--s1)}
+.ideas h3{font-size:22px;margin-bottom:8px}
+.ideas h3 span{color:var(--y)}
+.ideas p{margin:0;color:var(--mut);font-size:15px}
+.ideas .tag{display:inline-block;margin-top:12px;font-size:12px;color:var(--y);border:1px solid #ffc93c55;border-radius:99px;padding:2px 10px}
+</style>
+<section class="ideas" id="ideas">
+ <div class="wrap">
+  <div class="rv"><span class="k">مش مجرد بطاطس</span><h2>الحاجات اللي هتخلي الناس<br>تتكلم عن المكنة.</h2></div>
+  <div class="g rv">
+   <div><h3>اسحب <span>بالكود</span></h3><p>اطلب من الموبايل وإنت في الطريق، ولما توصل اكتب الكود على المكنة واستلم، زي سحب الفلوس من غير كارت. المكنة بتبدأ تقلي لما تقرّب.</p><span class="tag">تجربة</span></div>
+   <div><h3>ابعت علبة <span>هدية</span></h3><p>تدفع لصاحبك من مكانك، ويوصله كود على الواتساب يستلم بيه من أي مكنة. "عزومة" على بعد.</p><span class="tag">نمو</span></div>
+   <div><h3>استيكر <span>خلطتك</span></h3><p>المكنة بتطبع الاسم اللي الـ AI اختاره لخلطتك مع كود QR بيفتح الخلطة. الناس بتصوّره وتنشره، والكود بيجيب زباين جداد.</p><span class="tag">تسويق مجاني</span></div>
+   <div><h3>الخلطة تدخل <span>المنيو</span></h3><p>أكتر خلطة اتطلبت في الأسبوع بتظهر على كل الشاشات باسم صاحبها، وصاحبها ياخد علبته ببلاش طول الأسبوع.</p><span class="tag">ولاء</span></div>
+   <div><h3>مود <span>الماتش</span></h3><p>قبل الماتشات الكبيرة المكن بتتملا زيادة، وأي جون بيفتح خصم 10 دقايق في كل المكن في نفس اللحظة.</p><span class="tag">مبيعات</span></div>
+   <div><h3>المكنة في <span>الفرح</span></h3><p>تأجير المكنة بالليلة للأفراح والخطوبات وإيفنتات الشركات، بشاشة عليها أسامي العرسان أو لوجو الشركة.</p><span class="tag">دخل إضافي</span></div>
+   <div><h3>الشاشة <span>بتكسب</span></h3><p>لما المكنة فاضية، الشاشة الكبيرة بتعرض إعلانات لمحلات المنطقة. دخل تاني من نفس المكنة.</p><span class="tag">دخل إضافي</span></div>
+   <div><h3>الزيت <span>بيتباع</span></h3><p>الزيت المستعمل بيتجمع في كل زيارة ويتباع لمصانع بتعمل منه وقود حيوي. مفيش حاجة بتترمي.</p><span class="tag">استدامة</span></div>
+   <div><h3>اشتراك <span>الطلبة</span></h3><p>باقة شهرية بعدد علب بسعر ثابت لطلبة الجامعة اللي فيها المكنة. دخل مضمون أول كل شهر.</p><span class="tag">دخل ثابت</span></div>
+   <div><h3>المكنة <span>بتتكلم</span></h3><p>صوت بالعامية المصرية بيرحب ويهزر: "طلبك في الزيت يا باشا، دقيقتين ونسلّم". تجربة الناس تحب تصوّرها.</p><span class="tag">تجربة</span></div>
+   <div><h3>علبة <span>المفاجأة</span></h3><p>الـ AI بيختار توليفة جديدة كل يوم محدش يعرفها غير اللي يطلبها. فضول بيرجّع الزبون.</p><span class="tag">تجربة</span></div>
+   <div><h3>امتلك <span>مكنة</span></h3><p>مستثمر صغير يشتري مكنة، وإحنا نشغّلها ونملاها ونصونها، وهو ياخد نسبة من أرباحها كل شهر. كده بنكبر أسرع بفلوس أقل.</p><span class="tag">تمويل</span></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.pack .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px;margin-top:40px}
+.pack figure{margin:0;border:1px solid var(--ln);border-radius:28px;background:radial-gradient(ellipse at 50% 30%,#1a1a1a,#070707);overflow:hidden}
+.pack figure svg{width:100%;height:280px;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.pack figure:hover svg{transform:scale(1.05) rotate(-1.5deg)}
+.pack figcaption{padding:18px 22px 22px;border-top:1px solid var(--ln)}
+.pack figcaption b{font-family:"Readex Pro";font-size:20px;display:block}
+.pack figcaption span{color:var(--mut);font-size:15px}
+.pal{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.pal div{display:flex;align-items:center;gap:10px;border:1px solid var(--ln);border-radius:99px;padding:6px 16px 6px 6px;font-size:14px}
+.pal i{width:30px;height:30px;border-radius:50%;border:1px solid #333}
+</style>
+<section class="pack" id="pack">
+ <div class="wrap">
+  <div class="rv"><span class="k">التغليف</span><h2>علبة تتصوّر قبل ما تتاكل.</h2><p class="lead">أسود مطفي، وأصفر في مكانه بس. كل قطعة معمولة لمشكلة حقيقية: الصوص اللي بيقع، والعربية، والشلة.</p></div>
+  <div class="g">
+   <figure class="rv"><svg viewBox="0 0 300 280" id="pk1"></svg><figcaption><b>علبة الجيب</b><span>جيب جانبي بيشيل كوباية الصوص، فتغمّس وإنت ماشي بإيد واحدة.</span></figcaption></figure>
+   <figure class="rv"><svg viewBox="0 0 300 280">
+    <defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#1f1f1f"/><stop offset=".5" stop-color="#2c2c2c"/><stop offset="1" stop-color="#161616"/></linearGradient></defs>
+    <ellipse cx="150" cy="262" rx="60" ry="8" fill="#000" opacity=".7"/>
+    <g stroke="#d48f22" stroke-width="1.5"><rect x="112" y="34" width="11" height="80" rx="3" fill="#ffc93c" transform="rotate(-10 117 114)"/><rect x="130" y="22" width="11" height="92" rx="3" fill="#ffd866"/><rect x="148" y="28" width="11" height="86" rx="3" fill="#ffc93c" transform="rotate(5 153 114)"/><rect x="166" y="38" width="11" height="76" rx="3" fill="#f8cb4a" transform="rotate(12 171 114)"/></g>
+    <path d="M96 100 L204 100 L180 258 L120 258Z" fill="url(#cg)" stroke="#444"/>
+    <path d="M96 100 L204 100" stroke="#666" stroke-width="2"/>
+    <ellipse cx="150" cy="100" rx="22" ry="7" fill="#e5302a" stroke="#000" stroke-width="2" transform="translate(32 -8)"/>
+    <path d="M160 92 v-18 h44 v18" fill="#e5302a" stroke="#000" stroke-width="2" opacity=".0"/>
+    <use href="#mark" x="136" y="150" width="28" height="33"/>
+    <text x="150" y="210" text-anchor="middle" font-family="Readex Pro" font-weight="700" font-size="13" fill="#f4efe6">بطاطس محمرة</text>
+    <text x="150" y="240" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="10" fill="#777">مقاس حامل الكوبايات</text>
+   </svg><figcaption><b>كوباية العربية</b><span>على مقاس حامل الكوبايات، وغطا الصوص فوق. البطاطس في الزحمة من غير ما الكنبة تتبهدل.</span></figcaption></figure>
+   <figure class="rv"><svg viewBox="0 0 300 280">
+    <ellipse cx="150" cy="250" rx="130" ry="14" fill="#000" opacity=".7"/>
+    <path d="M24 170 L150 112 L276 170 L150 228Z" fill="#1c1c1c" stroke="#444"/>
+    <path d="M24 170 L24 184 L150 242 L276 184 L276 170 L150 228Z" fill="#111" stroke="#333"/>
+    <path d="M150 112 L150 228" stroke="#333" stroke-dasharray="4 4"/><path d="M87 141 L213 199M213 141 L87 199" stroke="#2c2c2c" stroke-dasharray="4 4"/>
+    <g stroke="#d48f22" stroke-width="1.2"><g id="pile">
+     <rect x="70" y="150" width="34" height="7" rx="2" fill="#ffc93c" transform="rotate(-25 87 153)"/><rect x="80" y="160" width="36" height="7" rx="2" fill="#f8cb4a" transform="rotate(15 98 163)"/><rect x="66" y="166" width="32" height="7" rx="2" fill="#ffd866" transform="rotate(-5 82 169)"/><rect x="88" y="146" width="30" height="7" rx="2" fill="#ffc93c" transform="rotate(30 103 149)"/>
+    </g><use href="#pile" x="110" y="-2"/><use href="#pile" x="58" y="28"/><use href="#pile" x="58" y="-30"/></g>
+    <ellipse cx="150" cy="170" rx="18" ry="9" fill="#e5302a" stroke="#000" stroke-width="2"/><ellipse cx="150" cy="170" rx="12" ry="5" fill="#ff5a4f"/>
+    <text x="150" y="268" text-anchor="middle" font-family="IBM Plex Sans Arabic" font-size="10" fill="#777">بتتفتح وتبقى صينية</text>
+   </svg><figcaption><b>صينية الشلة</b><span>العلبة الكبيرة بتتفتح على خطوط مقطّعة وتبقى صينية مسطحة، ونص فيها حفرة للصوص.</span></figcaption></figure>
+   <figure class="rv"><svg viewBox="0 0 300 280">
+    <g transform="rotate(-5 150 140)">
+     <rect x="50" y="56" width="200" height="168" rx="16" fill="#f4efe6"/>
+     <text x="232" y="90" text-anchor="start" font-family="IBM Plex Sans Arabic" font-size="11" fill="#666" direction="rtl">اسم الخلطة</text>
+     <text x="232" y="124" font-family="Readex Pro" font-weight="700" font-size="25" fill="#000" direction="rtl">المموجة الدهبية</text>
+     <text x="232" y="150" font-family="IBM Plex Sans Arabic" font-size="11" fill="#555" direction="rtl">مموجة · شيدر · بابريكا</text>
+     <rect x="70" y="80" width="56" height="56" fill="#000"/><rect x="76" y="86" width="44" height="44" fill="#f4efe6"/><rect x="82" y="92" width="14" height="14" fill="#000"/><rect x="100" y="110" width="14" height="14" fill="#000"/><rect x="82" y="112" width="8" height="8" fill="#000"/><rect x="104" y="92" width="10" height="10" fill="#000"/>
+     <line x1="66" y1="170" x2="234" y2="170" stroke="#ccc" stroke-dasharray="3 3"/>
+     <text x="232" y="194" font-family="IBM Plex Sans Arabic" font-size="11" fill="#333" direction="rtl">قرمشة</text><rect x="70" y="186" width="110" height="6" rx="3" fill="#e5e0d6"/><rect x="92" y="186" width="88" height="6" rx="3" fill="#ffc93c"/>
+     <text x="232" y="212" font-family="IBM Plex Sans Arabic" font-size="11" fill="#333" direction="rtl">حراقة</text><rect x="70" y="204" width="110" height="6" rx="3" fill="#e5e0d6"/><rect x="136" y="204" width="44" height="6" rx="3" fill="#e5302a"/>
+    </g>
+   </svg><figcaption><b>استيكر الخلطة</b><span>بيتطبع في المكنة لكل علبة: الاسم، والمكونات، والقرمشة والحراقة، وكود QR يفتح الخلطة لأي حد.</span></figcaption></figure>
+  </div>
+  <div class="pal rv"><div><i style="background:#000"></i>أسود مطفي</div><div><i style="background:#ffc93c"></i>أصفر بطاطس #FFC93C</div><div><i style="background:#e5302a"></i>أحمر صوص #E5302A</div><div><i style="background:#f4efe6"></i>أبيض ورق #F4EFE6</div><div><i style="background:#1c1c1c"></i>فحمي #1C1C1C</div></div>
+ </div>
+</section>
+
+<style>
+.where .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:40px}
+.where .c{border:1px solid var(--ln);border-radius:24px;padding:22px;background:var(--s1)}
+.where .c.big{grid-column:span 2;background:var(--y);color:#000;border-color:var(--y)}
+@media(max-width:560px){.where .c.big{grid-column:auto}}
+.where .c.big p{color:#3a2a00}
+.where h3{font-size:21px;margin-bottom:6px}
+.where p{margin:0;color:var(--mut);font-size:15px}
+</style>
+<section class="where" id="where">
+ <div class="wrap">
+  <div class="rv"><span class="k">فين المكن؟</span><h2>في أي مكان فيه ناس<br>وفيه فيشة كهربا.</h2><p class="lead">المكنة مش محتاجة محل ولا مطبخ ولا رخصة مطعم كاملة. متر ونص وكهربا، وهي تشتغل.</p></div>
+  <div class="g rv">
+   <div class="c big"><h3>الكمبوندات</h3><p>في النادي الاجتماعي أو جنب الجيم وملاعب الأطفال أو عند البوابة. السكان بيطلبوا من الموبايل ويستلموا وهم راجعين، وإدارة الكمبوند تاخد نسبة أو إيجار ثابت.</p></div>
+   <div class="c big"><h3>الشركات والمصانع</h3><p>في كافتيريا الموظفين أو مبنى الإدارة. الشركة ممكن تدعم العلبة لموظفيها، أو تشتري كروت شهرية، وفي المصانع بتخدم الورديات بالليل لما كل حاجة تكون قافلة.</p></div>
+   <div class="c"><h3>الجامعات والمدارس الدولية</h3><p>طلبة بين المحاضرات، واشتراكات شهرية.</p></div>
+   <div class="c"><h3>الأندية الرياضية</h3><p>بعد التمرين والماتشات، وزحمة الويك إند.</p></div>
+   <div class="c"><h3>المستشفيات</h3><p>للزوار والطاقم بالليل، المكنة شغالة 24 ساعة.</p></div>
+   <div class="c"><h3>المولات والسينمات</h3><p>قدام السينما، علبة قبل الفيلم في دقيقتين.</p></div>
+   <div class="c"><h3>محطات البنزين والطرق</h3><p>استراحات الطرق السريعة والساحل والعين السخنة.</p></div>
+   <div class="c"><h3>محطات المترو والقطارات</h3><p>زحمة رايح جاي كل يوم.</p></div>
+   <div class="c"><h3>المطارات والفنادق</h3><p>رحلات بالليل، وسياح بيحبوا يجربوا حاجة مختلفة.</p></div>
+   <div class="c"><h3>الساحل في الصيف</h3><p>مكن متنقلة تروح الساحل في الموسم وترجع.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.invest .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);margin-top:40px;align-items:start}
+@media(max-width:900px){.invest .g{grid-template-columns:1fr}}
+.rev{display:grid;gap:10px}
+.rev div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--ln)}
+.rev b{font-weight:600}.rev span{color:var(--mut);font-size:14px}
+.calc{background:var(--s1);border:1px solid var(--ln);border-radius:28px;padding:clamp(18px,3vw,28px)}
+.inps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px 14px}
+.inps label{display:grid;gap:4px;font-size:13px;color:var(--mut)}
+.inps input{font:inherit;font-size:16px;min-height:44px;background:#000;border:1px solid var(--ln);border-radius:12px;color:var(--ink);padding:6px 12px;direction:ltr;text-align:right}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--ln);border-radius:20px;overflow:hidden;margin-top:20px}
+.res div{background:#000;padding:18px}
+.res small{color:var(--mut);font-size:13px;display:block}
+.res b{font-family:"Readex Pro";font-size:clamp(24px,3.2vw,34px);line-height:1.2;display:block;direction:ltr;text-align:right}
+.res .hl b{color:var(--y)}
+.brk{display:grid;gap:8px;margin-top:20px}
+.brk div{display:grid;grid-template-columns:8em minmax(0,1fr) 6.5em;gap:10px;align-items:center;font-size:14px}
+.brk i{display:block;height:10px;border-radius:5px;background:#222;overflow:hidden}.brk i b{display:block;height:100%;transition:width .5s}
+.brk span:last-child{direction:ltr;text-align:right;color:var(--mut)}
+.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:56px}
+@media(max-width:760px){.road{grid-template-columns:1fr}}
+.road div{border-top:2px solid var(--ln);padding-top:16px}
+.road div:first-child{border-color:var(--y)}
+.road small{color:var(--y);font-weight:600}
+.road p{margin:6px 0 0;color:var(--mut);font-size:15px}
+.ask{margin-top:56px;border-radius:32px;padding:clamp(24px,5vw,56px);background:var(--y);color:#000;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:760px){.ask{grid-template-columns:1fr}}
+.ask h2{font-size:clamp(30px,4.4vw,48px)}
+.ask .n{font-family:"Readex Pro";font-weight:700;font-size:clamp(34px,5vw,56px);line-height:1;direction:ltr;text-align:right}
+.ask p{margin:10px 0 0}
+.ask .ct{margin-top:18px;border-bottom:2px dashed #0006;padding-bottom:6px;font-weight:600}
+</style>
+<section class="invest" id="invest">
+ <div class="wrap">
+  <div class="rv"><span class="k">للمستثمرين</span><h2>مطعم من غير إيجار محل،<br>ومن غير وردية موظفين.</h2><p class="lead">المكنة بتاخد متر ونص تقريباً، فبتتحط في أماكن الزحمة اللي محل كامل مستحيل يدخلها. والفني الواحد بيخدم مكن كتير، فالمصاريف بتفضل ثابتة لما العدد يزيد.</p></div>
+  <div class="g">
+   <div class="rv">
+    <h3>مصادر الدخل</h3>
+    <div class="rev">
+     <div><b>بيع العلب</b><span>الدخل الأساسي</span></div>
+     <div><b>إضافات وصوصات</b><span>بترفع متوسط الفاتورة</span></div>
+     <div><b>إعلانات على الشاشة</b><span>من نفس المكنة</span></div>
+     <div><b>تأجير للأفراح والإيفنتات</b><span>بالليلة</span></div>
+     <div><b>اشتراكات الطلبة</b><span>دخل ثابت شهري</span></div>
+     <div><b>بيع الزيت المستعمل</b><span>لمصانع الوقود الحيوي</span></div>
+     <div><b>امتلك مكنة</b><span>فرانشايز مصغّر</span></div>
+    </div>
+   </div>
+   <div class="calc rv">
+    <h3 style="margin-bottom:14px">احسبها بنفسك</h3>
+    <div class="inps" id="inps"></div>
+    <div class="res">
+     <div class="hl"><small>الاستثمار المطلوب</small><b id="rI"></b></div>
+     <div class="hl"><small>صافي الربح الشهري</small><b id="rP"></b></div>
+     <div><small>ترجّع فلوسك في</small><b id="rB"></b></div>
+     <div><small>ربح السنة</small><b id="rY"></b></div>
+    </div>
+    <div class="brk" id="brk"></div>
+    <p class="note" style="margin-top:14px">كل الأرقام افتراضات للتجربة، غيّرها براحتك. سعر المكنة الافتراضي مبني على إعلان لمكنة جديدة بحوالي 18 ألف يورو قبل الضريبة والشحن، وسعر اليورو حطّه بسعر النهارده. ده مش دراسة جدوى ولا وعد بأرباح.</p>
+   </div>
+  </div>
+  <div class="road rv">
+   <div><small>المرحلة الأولى · 3 شهور</small><h3>مكنة تجريبية</h3><p>مكنة واحدة في مكان زحمة، نقيس فيها المبيعات الفعلية ونظبط السعر والمنيو.</p></div>
+   <div><small>المرحلة التانية · 6 شهور</small><h3>خط سير كامل</h3><p>من 5 لـ 8 مكن بفني واحد، وتشغيل الـ AI الكامل للتوقع وخطوط السير.</p></div>
+   <div><small>المرحلة التالتة</small><h3>امتلك مكنة</h3><p>فتح باب المستثمرين الصغيرين يشتروا مكن نشغّلها، والتوسع في محافظات تانية.</p></div>
+  </div>
+  <div class="ask rv">
+   <div><h2>محتاجين شريك للمرحلة الأولى.</h2><p>حسب الافتراضات اللي في الحاسبة، المطلوب علشان نبدأ:</p><div class="ct">للتواصل: </div></div>
+   <div class="n" id="ask"></div>
+  </div>
+ </div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--ln);padding-block:40px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer p{margin:0;color:var(--mut);font-size:14px;max-width:60ch}
+</style>
+<footer><div class="wrap"><a class="brand" href="#top"><svg><use href="#mark"/></svg>بطاطس محمرة</a><p>عرض مبدئي لفكرة المشروع. الأسماء والأسعار والأرقام في الصفحة دي أمثلة للتوضيح.</p></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const R=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.floor(Math.random()*a.length)],by=(a,id)=>a.find(x=>x.id==id);
+const F=[{id:'classic',n:'كلاسيك',p:0,c:4,a:'الأصلية'},{id:'crinkle',n:'مموجة',p:0,c:5,a:'المموجة'},{id:'wedge',n:'ودجز',p:5,c:2,a:'الريفية'},{id:'curly',n:'كيرلي',p:10,c:4,a:'اللولبية'},{id:'sweet',n:'بطاطا',p:15,c:3,a:'الحلوة'}];
+const S=[{id:'ketchup',n:'كاتشب',c:'#e0301f',h:0,w:'ورد',j:'الحمرا'},{id:'mayo',n:'مايونيز',c:'#f6efd6',h:0,w:'سحاب',j:'البيضا'},{id:'cheddar',n:'شيدر',c:'#f5a316',h:0,w:'دهب',j:'الدهبية'},{id:'garlic',n:'ثومية',c:'#e3dfca',h:0,w:'توم',j:'التومية'},{id:'bbq',n:'باربكيو',c:'#6b2a12',h:1,w:'دخان',j:'المدخّنة'},{id:'hot',n:'شطة',c:'#b3150a',h:3,w:'نار',j:'النارية'}];
+const P=[{id:'salt',n:'ملح',c:'#ffffff',h:0},{id:'paprika',n:'بابريكا',c:'#c4441c',h:1},{id:'cheese',n:'جبنة',c:'#ffb21f',h:0},{id:'chili',n:'شطة',c:'#a8160b',h:2},{id:'cumin',n:'كمون',c:'#8b5a2b',h:0},{id:'herbs',n:'أعشاب',c:'#5d8a32',h:0}];
+const SPX={salt:{n:90,cs:['#ffffff','#f3f3f3','#e8e8e8'],s:[.7,1.3],sh:'sq'},paprika:{n:240,cs:['#c4441c','#a8340f','#d9582a'],s:[.4,1],al:.8},cheese:{n:200,cs:['#f6a21a','#ffbf3a','#e08a0c'],s:[.5,1.2],al:.9},chili:{n:60,cs:['#b0170b','#8d1208','#c92a12','#f0cf7f'],s:[1.2,2.5],sh:'fl'},cumin:{n:220,cs:['#7a4a22','#5e3818','#946033'],s:[.4,1],al:.75},herbs:{n:80,cs:['#4f7a28','#6f9a3a','#3b5e1d'],s:[1,2.1],sh:'fl'}};
+const B={s:{n:'صغيرة',cap:3,p:40,sc:.8},m:{n:'وسط',cap:4,p:60,sc:.9},l:{n:'كبيرة',cap:5,p:80,sc:1}};
+const X={st:0,pk:5,mx:10};
+const OC=['قدام الماتش','مع الشلة بالليل','وإنت راجع من الشغل','في الزحمة','وإنت بتذاكر','على الكورنيش'];
+const SH={
+ classic:h=>`<rect x="-4.5" width="9" height="${h}" rx="2" fill="#f8cb4a" stroke="#d48f22" stroke-width="1.5"/>`,
+ sweet:h=>`<rect x="-5" width="10" height="${h}" rx="2" fill="#ec7a2c" stroke="#b5501a" stroke-width="1.5"/>`,
+ crinkle:h=>{const n=Math.floor(h/6);let p='M-5 0';for(let i=0;i<n;i++)p+=` L-2.5 ${i*6+3} L-5 ${i*6+6}`;p+=` L5 ${n*6}`;for(let i=n;i>0;i--)p+=` L2.5 ${i*6-3} L5 ${i*6-6}`;return `<path d="${p}Z" fill="#f6c443" stroke="#d48f22" stroke-width="1.3"/>`},
+ wedge:h=>`<path d="M-9 0 L9 0 L6 ${h} L-6 ${h}Z" fill="#eaa83c" stroke="#c98222"/><path d="M9 0 L6 ${h}" stroke="#8a4a1c" stroke-width="4"/>`,
+ curly:h=>{let p='M0 0';for(let y=0;y<h;y+=12)p+=' q10 3 0 6 q-10 3 0 6';return `<path d="${p}" stroke="#d48f22" stroke-width="8" fill="none" stroke-linecap="round"/><path d="${p}" stroke="#f2b53c" stroke-width="5" fill="none" stroke-linecap="round"/>`}};
+const fries=(t,n,x0,x1,y,h0,h1)=>{let s='';for(let i=0;i<n;i++){const x=x0+(x1-x0)*(i+.5)/n,a=(i-(n-1)/2)*6;s+=`<g transform="translate(${x} ${y}) rotate(${a})">${SH[t](i%2?h0:h1)}</g>`}return s};
+const scoop=(t,i)=>({t,b:performance.now(),k:Array.from({length:8},()=>{const h=R(55,85);return {x:R(56,164),h,a:R(-15,15),y:166-i*12-h}}),tp:Array.from({length:9},()=>{const sp=150*(1-i*.07);return {x:150+(Math.random()-.5)*sp,y:150+(Math.random()-.5)*sp,a:R(0,3.14),L:R(50,78),sd:Math.floor(R(1,1e6))}})});
+const sauce=id=>({id,b:performance.now(),d:Array.from({length:11},(_,i)=>(i%2?-1:1)*R(5,12)),o:R(-6,6),tp:{y:R(100,200),ph:R(0,6.28),amp:R(16,28),fq:R(2.4,3.6),tl:R(-.3,.3)}});
+const spice=id=>{const d=SPX[id],r=Math.random,g=()=>(r()+r()+r()-1.5)/1.5;return {id,b:performance.now(),d:Array.from({length:26},()=>[R(58,162),R(-26,26),R(1.4,2.6)]),tp:Array.from({length:d.n},()=>({x:150+g()*75,y:150+g()*75,s:R(d.s[0],d.s[1]),c:d.cs[Math.floor(r()*d.cs.length)],a:R(0,6.28),dl:r()*420,f:[R(.6,1.4),R(.6,1.4),R(.6,1.4),R(.6,1.4)]}))}};
+function boxSVG(s,anim,label){
+ const b=B[s.size],ty=118-s.fries.length*12;
+ const fr=s.fries.map(q=>q.k.map(k=>`<g transform="translate(${k.x.toFixed(1)} ${k.y.toFixed(1)}) rotate(${k.a.toFixed(1)})">${SH[q.t](k.h)}</g>`).join('')).join('');
+ const sa=s.sauces.map((q,i)=>{const c=by(S,q.id).c;let p=`M50 ${(ty+q.o+i*7).toFixed(1)}`;q.d.forEach((d,j)=>p+=` L${60+j*11} ${(ty+q.o+i*7+d).toFixed(1)}`);const cl=anim=='s'&&i==s.sauces.length-1?' class="dz"':'';return `<path d="${p}" pathLength="1"${cl} stroke="${c}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`}).join('');
+ const sp=s.spices.map((q,i)=>`<g${anim=='p'&&i==s.spices.length-1?' class="sp"':''}>`+q.d.map(([x,dy,r])=>`<circle cx="${x.toFixed(1)}" cy="${(ty+dy).toFixed(1)}" r="${r.toFixed(1)}" fill="${by(P,q.id).c}"/>`).join('')+'</g>').join('');
+ const pk=s.ex.pk?`<path d="M168 168 L206 168 L200 238 L164 238Z" fill="#141414" stroke="#555" stroke-width="1.5"/><ellipse cx="187" cy="166" rx="17" ry="6" fill="#e5302a" stroke="#000" stroke-width="1.5"/><ellipse cx="187" cy="165" rx="11" ry="3" fill="#ff6a5f"/>`:'';
+ const st=s.ex.st?`<rect x="66" y="206" width="88" height="28" rx="5" fill="#f4efe6" transform="rotate(-3 110 220)"/><text x="110" y="225" text-anchor="middle" font-family="Readex Pro" font-weight="700" font-size="11" fill="#000" transform="rotate(-3 110 220)">${(label||'خلطتك').replace(/[<&>"]/g,'')}</text>`:'';
+ return `<svg viewBox="0 0 220 250" class="${anim=='b'?'pop':''}" role="img" aria-label="العلبة"><g transform="translate(110 250) scale(${b.sc}) translate(-110 -250)">
+ <ellipse cx="110" cy="246" rx="70" ry="6" fill="#000" opacity=".8"/>
+ <path d="M34 118 L186 118 L182 134 L38 134Z" fill="#0c0c0c"/>${fr}${sa}${sp}
+ <path d="M30 126 L190 126 L172 246 L48 246Z" fill="#1c1c1c" stroke="#4a4a4a" stroke-width="1.5"/>
+ <path d="M30 126 L190 126" stroke="#8a8a8a" stroke-width="2"/>
+ <use href="#mark" x="97" y="144" width="26" height="30"/>
+ <text x="110" y="196" text-anchor="middle" font-family="Readex Pro" font-weight="700" font-size="14" fill="#f4efe6">بطاطس محمرة</text>${st}${pk}</g></svg>`;
+}
+
+/* ---------- kiosk ---------- */
+const it=(k,id,art,n)=>`<div data-k="${k}" data-id="${id}" tabindex="0" role="button" aria-label="${n}">${art}<span>${n}</span></div>`;
+const DPR=Math.min(2,window.devicePixelRatio||1);
+const rng=seed=>()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const shade=(h,p)=>{const n=parseInt(h.slice(1),16),f=v=>Math.max(0,Math.min(255,Math.round(v+(p<0?v:255-v)*p/100)));return '#'+[n>>16,n>>8&255,n&255].map(v=>f(v).toString(16).padStart(2,'0')).join('')};
+const FT={classic:{w:9,g:['#c27f1c','#efc35a','#fbe5a1','#dca33c'],e:'rgba(140,70,8,.6)'},crinkle:{w:10,g:['#c58420','#f1c75e','#fde7a6','#dda53d'],e:'rgba(140,70,8,.55)',r:1},wedge:{w:17,g:['#c8862a','#f0c26a','#f7d891','#e0aa4e'],e:'rgba(120,60,10,.5)',sk:'#7b3d12'},sweet:{w:9.5,g:['#a8461a','#e47a32','#f7a764','#cc6125'],e:'rgba(110,30,5,.6)'},curly:{w:7}};
+function stick(c,x,y,L,a,t,seed,sc=1,al=1){
+ const f=FT[t],r=rng(seed);c.save();c.globalAlpha=al;c.translate(x,y);c.rotate(a);c.scale(sc,sc);
+ if(t=='curly'){const pts=[];for(let i=0;i<=28;i++){const q=i/28;pts.push([-L/2+q*L,Math.sin(q*Math.PI*3.6+seed)*5.5])}
+  const line=()=>{c.beginPath();pts.forEach(([px,py],i)=>i?c.lineTo(px,py):c.moveTo(px,py))};
+  c.lineCap='round';c.lineJoin='round';c.shadowColor='rgba(0,0,0,.55)';c.shadowBlur=5;c.shadowOffsetY=3;
+  line();c.strokeStyle='#b0701a';c.lineWidth=8.5;c.stroke();c.shadowColor='transparent';
+  line();c.strokeStyle='#eab650';c.lineWidth=6;c.stroke();
+  c.translate(-.5,-1.5);line();c.strokeStyle='rgba(255,240,195,.6)';c.lineWidth=1.4;c.stroke();
+  c.fillStyle='rgba(185,70,20,.45)';for(let i=0;i<14;i++){c.beginPath();c.arc(-L/2+r()*L,(r()-.5)*9,.7,0,7);c.fill()}
+  c.restore();return}
+ const w=f.w,h=w/2;
+ const shape=()=>{c.beginPath();if(t=='wedge'){c.moveTo(-L/2,-h*.5);c.quadraticCurveTo(0,-h*.95,L/2,-h*.5);c.lineTo(L/2+2,h*.25);c.quadraticCurveTo(0,h*1.2,-L/2-2,h*.25);c.closePath()}else c.roundRect(-L/2,-h,L,w,w*.3)};
+ c.shadowColor='rgba(0,0,0,.6)';c.shadowBlur=6;c.shadowOffsetY=3;shape();
+ const g=c.createLinearGradient(0,-h,0,h);g.addColorStop(0,f.g[0]);g.addColorStop(.28,f.g[1]);g.addColorStop(.5,f.g[2]);g.addColorStop(1,f.g[3]);c.fillStyle=g;c.fill();
+ c.shadowColor='transparent';c.clip();
+ const e=c.createLinearGradient(-L/2,0,L/2,0);e.addColorStop(0,f.e);e.addColorStop(.12+r()*.1,'rgba(0,0,0,0)');e.addColorStop(.82-r()*.1,'rgba(0,0,0,0)');e.addColorStop(1,f.e);c.fillStyle=e;c.fillRect(-L/2-3,-h-3,L+6,w+6);
+ if(f.r){c.fillStyle='rgba(150,85,15,.3)';for(let q=-L/2+2;q<L/2;q+=3.6)c.fillRect(q,-h,1.3,w);c.fillStyle='rgba(255,245,210,.28)';for(let q=-L/2+3.4;q<L/2;q+=3.6)c.fillRect(q,-h,.9,w)}
+ if(f.sk){const k=c.createLinearGradient(0,h*.1,0,h*1.1);k.addColorStop(0,'rgba(0,0,0,0)');k.addColorStop(.35,f.sk);k.addColorStop(1,'#4a2208');c.fillStyle=k;c.fillRect(-L/2-3,0,L+6,h+3);c.fillStyle='rgba(50,20,5,.55)';for(let i=0;i<18;i++)c.fillRect(-L/2+r()*L,h*(.45+r()*.45),1.3,1.1)}
+ c.fillStyle='rgba(130,70,10,.35)';for(let i=0;i<6;i++){c.beginPath();c.arc(-L/2+r()*L,(r()-.5)*w*.8,.5+r()*.8,0,7);c.fill()}
+ c.fillStyle='rgba(255,250,225,.55)';c.fillRect(-L/2+3,-h*.48,L-6,1.1);
+ c.restore();
+}
+function basketCanvas(t){const c=document.createElement('canvas');c.width=c.height=80*DPR;const x=c.getContext('2d');x.scale(DPR,DPR);const r=rng(t.length*31);
+ for(let i=0;i<7;i++)stick(x,17+i*7.6+(r()-.5)*3,28+r()*7,48,-Math.PI/2+(r()-.5)*.4,t,i*7+t.length,.85);
+ x.beginPath();x.moveTo(5,40);x.lineTo(75,40);x.lineTo(69,77);x.lineTo(11,77);x.closePath();const g=x.createLinearGradient(5,0,75,0);g.addColorStop(0,'#2f3235');g.addColorStop(.45,'#9aa1a7');g.addColorStop(.6,'#c3c9ce');g.addColorStop(1,'#2f3235');x.fillStyle=g;x.globalAlpha=.9;x.fill();x.globalAlpha=1;
+ x.strokeStyle='rgba(15,15,15,.55)';x.lineWidth=1;for(let i=0;i<10;i++){x.beginPath();x.moveTo(8+i*7,40);x.lineTo(13+i*6,77);x.stroke()}for(let j=0;j<4;j++){const yy=47+j*8;x.beginPath();x.moveTo(6+j*1.6,yy);x.lineTo(74-j*1.6,yy);x.stroke()}
+ x.strokeStyle='#dfe3e6';x.lineWidth=2.2;x.beginPath();x.moveTo(4,40);x.lineTo(76,40);x.stroke();return c}
+const heapCache={};
+function heap(t){if(heapCache[t])return heapCache[t];const c=document.createElement('canvas');c.width=c.height=90*DPR;const x=c.getContext('2d');x.scale(DPR,DPR);const r=rng(t.length*7);
+ for(let i=0;i<10;i++)stick(x,45+(r()-.5)*36,45+(r()-.5)*36,R(44,64),r()*3.14,t,i+11);return heapCache[t]=c.toDataURL()}
+const bottle=(s,i)=>`<svg viewBox="0 0 44 92"><defs><linearGradient id="bg${i}" x1="0" x2="1"><stop offset="0" stop-color="${shade(s.c,-45)}"/><stop offset=".3" stop-color="${s.c}"/><stop offset=".5" stop-color="${shade(s.c,22)}"/><stop offset=".75" stop-color="${s.c}"/><stop offset="1" stop-color="${shade(s.c,-55)}"/></linearGradient><linearGradient id="cp${i}" x1="0" x2="1"><stop offset="0" stop-color="#8d8d8d"/><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#7a7a7a"/></linearGradient></defs>
+<ellipse cx="22" cy="89" rx="15" ry="2.5" fill="#000" opacity=".6"/><path d="M20.5 1h3l3.5 12h-10z" fill="url(#cp${i})"/><rect x="11" y="12" width="22" height="11" rx="3" fill="url(#cp${i})"/>
+<path d="M11 23h22q7 4 7 15v42q0 8-8 8H12q-8 0-8-8V38q0-11 7-15z" fill="url(#bg${i})"/>
+<rect x="4" y="50" width="36" height="20" fill="#0a0a0a" opacity=".88"/><use href="#mark" x="17.5" y="52.5" width="9" height="11"/><rect x="12" y="66" width="20" height="1.5" rx=".7" fill="#ffc93c" opacity=".6"/>
+<path d="M11.5 30q-3 8-3 18M10 74v5" stroke="#fff" stroke-opacity=".6" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>`;
+const shaker=(p,i)=>`<svg viewBox="0 0 44 82"><defs><pattern id="pt${i}" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="${p.c}"/><circle cx=".8" cy=".8" r=".6" fill="${shade(p.c,-40)}"/><circle cx="2.2" cy="2.1" r=".45" fill="${shade(p.c,35)}"/></pattern><linearGradient id="gl${i}" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".2" stop-color="#fff" stop-opacity=".04"/><stop offset=".8" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#fff" stop-opacity=".2"/></linearGradient><linearGradient id="md${i}" x1="0" x2="1"><stop offset="0" stop-color="#55595c"/><stop offset=".45" stop-color="#e9edf0"/><stop offset="1" stop-color="#4a4d50"/></linearGradient></defs>
+<ellipse cx="22" cy="79" rx="16" ry="2.5" fill="#000" opacity=".6"/><path d="M8 17Q8 6 22 6T36 17Z" fill="url(#md${i})"/><g fill="#222"><circle cx="17" cy="11" r="1.1"/><circle cx="22" cy="9.5" r="1.1"/><circle cx="27" cy="11" r="1.1"/><circle cx="19.5" cy="14" r="1.1"/><circle cx="24.5" cy="14" r="1.1"/></g>
+<rect x="7" y="17" width="30" height="7" fill="url(#md${i})"/><rect x="8" y="24" width="28" height="53" rx="6" fill="#ffffff10" stroke="#ffffff40"/>
+<path d="M9.5 40q12.5-3 25 0v30.5q0 5-5 5h-15q-5 0-5-5z" fill="url(#pt${i})"/><rect x="8" y="24" width="28" height="53" rx="6" fill="url(#gl${i})"/><path d="M12 29v40" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/></svg>`;
+$('#fr').innerHTML=F.map(f=>it('fry',f.id,'',f.n)).join('');
+$$('#fr [data-k]').forEach((d,i)=>d.prepend(basketCanvas(F[i].id)));
+$('#sauces').innerHTML=S.map((s,i)=>it('sauce',s.id,bottle(s,i),s.n)).join('');
+$('#spices').innerHTML=P.map((p,i)=>it('spice',p.id,shaker(p,i),p.n)).join('');
+
+/* realistic top-down scene */
+const cv=$('#cv'),cx=cv.getContext('2d'),SZ=300;cv.width=cv.height=SZ*DPR;
+const liner=(()=>{const o=document.createElement('canvas');o.width=o.height=SZ*DPR;const c=o.getContext('2d');c.scale(DPR,DPR);const r=rng(7);
+ c.fillStyle='#ebe2cf';c.fillRect(0,0,SZ,SZ);
+ for(let i=0;i<90;i++){c.fillStyle=r()<.5?'rgba(255,255,255,.08)':'rgba(110,90,60,.05)';c.beginPath();const x=r()*SZ,y=r()*SZ;c.moveTo(x,y);for(let k=0;k<4;k++)c.lineTo(x+(r()-.5)*110,y+(r()-.5)*110);c.fill()}
+ c.globalAlpha=.09;c.fillStyle='#b8801a';for(let y=8,row=0;y<SZ;y+=30,row++)for(let x=(row%2)*15;x<SZ;x+=30){c.beginPath();c.roundRect(x,y+2,3,9,1.5);c.roundRect(x+4.5,y,3,11,1.5);c.roundRect(x+9,y+2,3,9,1.5);c.fill()}
+ c.globalAlpha=1;c.strokeStyle='rgba(110,90,60,.13)';c.beginPath();c.moveTo(0,105);c.lineTo(SZ,190);c.moveTo(120,0);c.lineTo(175,SZ);c.stroke();
+ for(let i=0;i<2500;i++){c.fillStyle=`rgba(${r()<.5?'255,255,255':'80,60,35'},${r()*.09})`;c.fillRect(r()*SZ,r()*SZ,1,1)}return o})();
+const ease=t=>1+2.2*(t-1)**3+1.2*(t-1)**2;
+function sauceDraw(c,q,k){const col=by(S,q.id).c;let pts;if(q.pts)pts=q.pts;else{const t=q.tp,N=40;pts=[];for(let i=0;i<N;i++){const u=i/(N-1),x=62+u*176;pts.push([x,t.y+Math.sin(t.ph+u*t.fq*Math.PI)*t.amp+t.tl*(x-150)])}}
+ if(pts.length<2)return;const n=q.pts?pts.length:Math.max(2,Math.floor(k*pts.length)),P2=pts.slice(0,n);
+ const line=(dx=0,dy=0)=>{c.beginPath();c.moveTo(P2[0][0]+dx,P2[0][1]+dy);for(let i=1;i<P2.length-1;i++){const mx=(P2[i][0]+P2[i+1][0])/2,my=(P2[i][1]+P2[i+1][1])/2;c.quadraticCurveTo(P2[i][0]+dx,P2[i][1]+dy,mx+dx,my+dy)}c.lineTo(P2[P2.length-1][0]+dx,P2[P2.length-1][1]+dy)};
+ c.save();c.lineCap='round';c.lineJoin='round';
+ c.shadowColor='rgba(0,0,0,.45)';c.shadowBlur=5;c.shadowOffsetY=3;line();c.strokeStyle=shade(col,-35);c.lineWidth=9.5;c.stroke();c.shadowColor='transparent';
+ line();c.strokeStyle=col;c.lineWidth=7;c.stroke();
+ line(-1,-1.8);c.strokeStyle='rgba(255,255,255,.55)';c.lineWidth=1.8;c.stroke();
+ c.restore()}
+function spiceDraw(c,q,now){const d=SPX[q.id];for(const p of q.tp){const t=(now-q.b-p.dl)/260;if(t<0)continue;const e=Math.min(1,t);c.globalAlpha=e*(d.al||1);c.fillStyle=p.c;const y=p.y-18*(1-e);
+ if(d.sh=='sq'){c.save();c.translate(p.x,y);c.rotate(p.a);c.fillRect(-p.s/2,-p.s/2,p.s,p.s);c.fillStyle='rgba(255,255,255,.9)';c.fillRect(-p.s/2,-p.s/2,p.s/2,p.s/2);c.restore()}
+ else if(d.sh=='fl'){c.save();c.translate(p.x,y);c.rotate(p.a);c.beginPath();c.moveTo(-p.s*p.f[0],0);c.lineTo(0,-p.s*p.f[1]*.6);c.lineTo(p.s*p.f[2],0);c.lineTo(0,p.s*p.f[3]*.6);c.fill();c.restore()}
+ else{c.beginPath();c.arc(p.x,y,p.s,0,7);c.fill()}}c.globalAlpha=1}
+function paint(now){const c=cx;c.setTransform(DPR,0,0,DPR,0,0);c.clearRect(0,0,SZ,SZ);
+ const sc=({s:.84,m:.92,l:1})[st.size];c.save();c.translate(150,150);c.scale(sc,sc);c.translate(-150,-150);
+ c.shadowColor='rgba(0,0,0,.85)';c.shadowBlur=34;c.shadowOffsetY=16;c.beginPath();c.roundRect(14,14,272,272,42);const g=c.createLinearGradient(14,14,286,286);g.addColorStop(0,'#2b2b2b');g.addColorStop(.5,'#191919');g.addColorStop(1,'#101010');c.fillStyle=g;c.fill();c.shadowColor='transparent';
+ c.strokeStyle='rgba(255,255,255,.14)';c.lineWidth=1.2;c.stroke();
+ c.font='700 9px "Readex Pro",sans-serif';c.textAlign='center';c.fillStyle='rgba(244,239,230,.55)';c.fillText('بطاطس محمرة',150,27);
+ c.fillStyle='#ffc93c';[[143,4],[148,0],[153,4]].forEach(([x,y])=>{c.beginPath();c.roundRect(x+0,276+y-8,3,8-y+4,1.5);c.fill()});
+ c.beginPath();c.roundRect(32,32,236,236,30);c.fillStyle='#090909';c.fill();
+ c.save();c.beginPath();c.roundRect(40,40,220,220,24);c.clip();c.drawImage(liner,0,0,SZ,SZ);
+ const r=rng(99),gn=Math.min(st.fries.length*3,14);for(let i=0;i<gn;i++){const x=65+r()*170,y=65+r()*170,rad=12+r()*24,gg=c.createRadialGradient(x,y,0,x,y,rad);gg.addColorStop(0,'rgba(205,160,70,.26)');gg.addColorStop(1,'rgba(205,160,70,0)');c.fillStyle=gg;c.fillRect(x-rad,y-rad,rad*2,rad*2)}
+ const ws=c.createRadialGradient(150,150,70,150,150,165);ws.addColorStop(0,'rgba(0,0,0,0)');ws.addColorStop(1,'rgba(0,0,0,.5)');c.fillStyle=ws;c.fillRect(0,0,SZ,SZ);
+ if(!st.fries.length){c.font='600 13px "IBM Plex Sans Arabic",sans-serif';c.fillStyle='rgba(90,70,45,.6)';c.fillText('اسحب البطاطس هنا',150,154)}
+ st.fries.forEach(q=>q.tp.forEach((k,j)=>{const t=Math.min(1,Math.max(0,(now-(q.b||0)-j*30)/380));if(t<=0)return;const e=ease(t);stick(c,k.x,k.y-36*(1-t),k.L,k.a,q.t,k.sd,1+.35*(1-t),Math.min(1,t*2))}));
+ st.sauces.forEach(q=>sauceDraw(c,q,Math.min(1,(now-(q.b||0))/750)));
+ st.spices.forEach(q=>spiceDraw(c,q,now));
+ if(st.fries.length){for(let i=0;i<4;i++){const ph=(now/2800+i*.25)%1,x=110+i*27+Math.sin(now/900+i)*10,y=200-ph*160,rd=16+ph*26,gg=c.createRadialGradient(x,y,0,x,y,rd);gg.addColorStop(0,`rgba(255,255,255,${.1*Math.sin(ph*Math.PI)})`);gg.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=gg;c.fillRect(x-rd,y-rd,rd*2,rd*2)}}
+ c.restore();
+ c.beginPath();c.roundRect(32,32,236,236,30);c.strokeStyle='rgba(255,201,60,.16)';c.lineWidth=1;c.stroke();
+ if(closedAt){const p=Math.min(1,(now-closedAt)/1400);c.save();c.beginPath();c.roundRect(32,32,236,236,30);c.clip();
+  [['l',0],['r',.12],['t',.3],['b',.45]].forEach(([sd,d])=>{const q=Math.min(1,Math.max(0,(p-d)/.42));if(!q)return;const e=1-(1-q)**3,H=118*e+.5;let x=32,y=32,w=236,h=236,gx0=0,gy0=0,gx1=0,gy1=0;
+   if(sd=='l'){w=H;gx0=32;gx1=150}if(sd=='r'){x=268-H;w=H;gx0=268;gx1=150}if(sd=='t'){h=H;gy0=32;gy1=150}if(sd=='b'){y=268-H;h=H;gy0=268;gy1=150}
+   const g=c.createLinearGradient(gx0||150,gy0||150,gx1||150,gy1||150);g.addColorStop(0,'#2a2a2a');g.addColorStop(1,'#151515');c.shadowColor='rgba(0,0,0,.7)';c.shadowBlur=16;c.fillStyle=g;c.fillRect(x,y,w,h);c.shadowColor='transparent';
+   c.fillStyle=`rgba(255,255,255,${.12*Math.sin(e*Math.PI)})`;c.fillRect(x,y,w,h);c.strokeStyle='rgba(255,255,255,.08)';c.strokeRect(x+.5,y+.5,w-1,h-1)});
+  if(p>=1){c.strokeStyle='rgba(0,0,0,.5)';c.lineWidth=1.5;c.beginPath();c.moveTo(150,32);c.lineTo(150,150);c.moveTo(32,150);c.lineTo(268,150);c.stroke();
+   const a=Math.min(1,(now-closedAt-1400)/400);c.globalAlpha=Math.max(0,a);c.fillStyle='#ffc93c';[[128,118,14,52],[143,108,14,62],[158,118,14,52]].forEach(([x,y,w,h])=>{c.beginPath();c.roundRect(x,y,w,h,7);c.fill()});c.fillStyle='#e5302a';c.beginPath();c.arc(165,110,6,0,7);c.fill();
+   c.font='700 17px "Readex Pro",sans-serif';c.textAlign='center';c.fillStyle='#f4efe6';c.fillText('بطاطس محمرة',150,200);c.font='600 10px "IBM Plex Sans Arabic",sans-serif';c.fillStyle='rgba(244,239,230,.5)';c.fillText('اتقلت مخصوص ليك',150,218);c.globalAlpha=1}
+  c.restore()}
+ if(st.ex.pk){const col=st.sauces[0]?by(S,st.sauces[0].id).c:'#e0301f';c.save();c.shadowColor='rgba(0,0,0,.7)';c.shadowBlur=12;c.shadowOffsetY=6;c.beginPath();c.arc(258,42,30,0,7);const pg=c.createLinearGradient(228,12,288,72);pg.addColorStop(0,'#f6f1e8');pg.addColorStop(1,'#bdb4a2');c.fillStyle=pg;c.fill();c.shadowColor='transparent';
+  c.beginPath();c.arc(258,42,25,0,7);c.fillStyle='#d9d0be';c.fill();const sg=c.createRadialGradient(252,36,2,258,42,23);sg.addColorStop(0,shade(col,25));sg.addColorStop(.7,col);sg.addColorStop(1,shade(col,-40));c.beginPath();c.arc(258,42,22.5,0,7);c.fillStyle=sg;c.fill();
+  c.beginPath();c.ellipse(250,34,8,3.5,-.6,0,7);c.fillStyle='rgba(255,255,255,.5)';c.fill();c.restore()}
+ if(st.ex.mx){c.save();c.shadowColor='rgba(0,0,0,.6)';c.shadowBlur=8;c.shadowOffsetY=4;c.beginPath();c.arc(40,40,17,0,7);const mg=c.createLinearGradient(23,23,57,57);mg.addColorStop(0,'#ffe597');mg.addColorStop(1,'#d39a12');c.fillStyle=mg;c.fill();c.shadowColor='transparent';c.font='700 18px "Readex Pro",sans-serif';c.fillStyle='#3a2600';c.fillText('؟',40,47);c.restore()}
+ if(st.ex.st){c.save();c.translate(150,280);c.rotate(-.04);c.shadowColor='rgba(0,0,0,.6)';c.shadowBlur=8;c.shadowOffsetY=3;c.beginPath();c.roundRect(-72,-15,144,30,5);c.fillStyle='#f6f1e8';c.fill();c.shadowColor='transparent';
+  c.fillStyle='#ffc93c';c.fillRect(56,-15,16,30);c.font='700 12px "Readex Pro",sans-serif';c.fillStyle='#111';c.fillText(nm?nm.n:'اسم خلطتك',-6,5);c.restore()}
+ c.restore()}
+let loopOn=false;
+function frame(now){paint(now);if($('[data-s=build]').classList.contains('on')&&!document.hidden)requestAnimationFrame(frame);else loopOn=false}
+function kick(){if(!loopOn){loopOn=true;requestAnimationFrame(frame)}}
+
+
+const fresh=()=>({size:'m',fries:[],sauces:[],spices:[],ex:{st:1,pk:0,mx:0}});
+let st=fresh(),hist=[],nm=null,closedAt=null;
+try{const v=JSON.parse(localStorage.getItem('bm-k3'));if(v&&v.ex&&B[v.size]){[...v.fries,...v.sauces,...v.spices].forEach(q=>q.b=-9e9);st=v}}catch(e){}
+const zone=$('#zone'),hint=$('#hint');
+const uq=a=>[...new Set(a.map(q=>q.id))];
+const heat=()=>Math.min(5,uq(st.sauces).reduce((a,id)=>a+by(S,id).h,0)+uq(st.spices).reduce((a,id)=>a+by(P,id).h,0));
+const crunch=()=>st.fries.length?Math.round(st.fries.reduce((a,q)=>a+by(F,q.t).c,0)/st.fries.length):0;
+const price=()=>B[st.size].p+st.fries.reduce((a,q)=>a+by(F,q.t).p,0)+uq(st.sauces).length*10+uq(st.spices).length*5+Object.keys(X).reduce((a,k)=>a+(st.ex[k]?X[k]:0),0);
+function nameIt(){
+ if(!st.fries.length){nm=null;return}
+ const cnt={};st.fries.forEach(q=>cnt[q.t]=(cnt[q.t]||0)+1);
+ const f=by(F,Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a])[0]),s=st.sauces[0]&&by(S,st.sauces[0].id),p=st.spices[0]&&by(P,st.spices[0].id),h=heat();
+ const ht=h>=3?'المولّعة':h>=1?'المسخّنة':'الرايقة',sa=s?s.j:'المقرمشة';
+ const T=[()=>`${f.a} ${sa}`,()=>`${sa} ${ht}`];
+ if(s)T.push(()=>`${f.n} × ${s.n}`);
+ if(p)T.push(()=>`${f.a} بال${p.n}`);
+ if(st.fries.length>1&&Object.keys(cnt).length>1)T.push(()=>`الخلطة ${ht}`);
+ nm={n:pick(T)(),o:pick(OC)};
+}
+
+function say(t,w){hint.textContent=t;hint.classList.remove('warn');if(w){void hint.offsetWidth;hint.classList.add('warn')}}
+function render(anim){
+ kick();
+ $$('.sz button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.z==st.size));
+ $$('#extras button').forEach(b=>b.setAttribute('aria-pressed',!!st.ex[b.dataset.x]));
+ $('#mc').style.width=crunch()*20+'%';$('#mh').style.width=heat()*20+'%';
+ $('#nm').textContent=nm?nm.n:'مستني أول غرفة';
+ $('#pay').textContent=closedAt?`ادفع ${price()} ج`:'اقفل العلبة';$('#pay').disabled=!st.fries.length;$('#opn').hidden=!closedAt;
+ $('#undo').disabled=!hist.length;$('#clr').disabled=!st.fries.length&&!st.sauces.length&&!st.spices.length;
+ try{localStorage.setItem('bm-k3',JSON.stringify(st))}catch(e){}
+}
+const save=()=>{hist.push(JSON.stringify(st));if(hist.length>40)hist.shift()};
+function scribble(){const p=[];let x=R(80,110),y=R(80,120),a=R(0,.6);for(let i=0;i<34;i++){a+=R(-.9,.9);x+=Math.cos(a)*7;y+=Math.sin(a)*7;if(x<70||x>230)a=Math.PI-a;if(y<70||y>230)a=-a;x=Math.min(230,Math.max(70,x));y=Math.min(230,Math.max(70,y));p.push([x,y])}return p}
+function canAdd(k,id){const L=k=='sauce'?st.sauces:st.spices;if(!L.some(q=>q.id==id)&&uq(L).length>=3){say(k=='sauce'?'3 أنواع صوص كفاية… العلبة هتغرق.':'3 أنواع توابل كفاية.',1);return false}if(L.length>=12){say('كفاية كده، العلبة اتملت.',1);return false}return true}
+function apply(k,id,el){
+ if(closedAt){say('العلبة مقفولة. افتحها الأول لو عايز تزوّد.',1);return}
+ const b=B[st.size];
+ if(k=='fry'){if(st.fries.length>=b.cap){say('العلبة اتملت. كبّرها، أو روح على الصوص والتوابل.',1);return}
+  save();st.fries.push(scoop(id,st.fries.length));el?.classList.remove('lift');void el?.offsetWidth;el?.classList.add('lift');
+  say(st.fries.length>=b.cap?'العلبة اتملت. يلا على الصوص والتوابل.':`${by(F,id).n} نزلت. فاضل ${b.cap-st.fries.length} غرفات.`);nameIt();render('f');return}
+ if(!st.fries.length){say('اغرف بطاطس الأول.',1);return}
+ if(!canAdd(k,id))return;
+ if(k=='sauce'){save();st.sauces.push({id,b:-9e9,pts:scribble()});say(`${by(S,id).n} اتعصر. المرة الجاية امسك الإزازة وحرّكها بإيدك فوق العلبة.`);nameIt();render();return}
+ if(k=='spice'){save();st.spices.push(spice(id));say(`رشّة ${by(P,id).n}. جرّب تمسك البرطمان وترجّه فوق الحتة اللي عايزها.`);nameIt();render()}
+}
+nameIt();render();
+
+$$('.sz button').forEach(b=>b.onclick=()=>{const z=b.dataset.z;if(z==st.size)return;if(closedAt){say('العلبة مقفولة. افتحها الأول.',1);return}save();st.size=z;const c=B[z].cap;if(st.fries.length>c){st.fries=st.fries.slice(0,c);say(`العلبة ال${B[z].n} شالت ${c} غرفات بس.`)}else say(`علبة ${B[z].n}.`);nameIt();render('b')});
+$$('.tb button').forEach(b=>b.onclick=()=>{$$('.tb button').forEach(x=>x.setAttribute('aria-selected',x==b));['sauces','spices','extras'].forEach(i=>$('#'+i).hidden=i!=b.dataset.t)});
+$$('#extras button').forEach(b=>b.onclick=()=>{save();st.ex[b.dataset.x]=st.ex[b.dataset.x]?0:1;if(b.dataset.x=='mx'&&st.ex.mx)say('الـ AI هيختار لمسة سرية ومش هيقولك غير لما تدوق.');render()});
+$('#undo').onclick=()=>{if(!hist.length)return;st=JSON.parse(hist.pop());nameIt();render();say('رجعنا خطوة.')};
+$('#opn').onclick=()=>{closedAt=null;render();kick();say('العلبة اتفتحت. كمّل عليها.')};
+$('#clr').onclick=()=>{closedAt=null;save();st.fries=[];st.sauces=[];st.spices=[];nm=null;render();say('العلبة فضيت. ابدأ من الأول.')};
+
+/* drag */
+let dr=null;
+const over=(x,y)=>{const r=zone.getBoundingClientRect();return x>r.left&&x<r.right&&y>r.top&&y<r.bottom};
+const toBox=e=>{const r=cv.getBoundingClientRect(),sc=({s:.84,m:.92,l:1})[st.size],x=(e.clientX-r.left)/r.width*300,y=(e.clientY-r.top)/r.height*300;return [150+(x-150)/sc,150+(y-150)/sc]};
+const inL=([x,y])=>x>46&&x<254&&y>46&&y<254;
+function emit(){if(!dr||!dr.q||!dr.pt||!dr.on)return;const d=SPX[dr.id],r=Math.random,g=()=>(r()+r()+r()-1.5)/1.5,now=performance.now();if(dr.q.tp.length>900)return;
+ for(let i=0;i<Math.ceil(d.n/40);i++)dr.q.tp.push({x:dr.pt[0]+g()*14,y:dr.pt[1]+8+g()*14,s:R(d.s[0],d.s[1]),c:d.cs[Math.floor(r()*d.cs.length)],a:R(0,6.28),dl:now,f:[R(.6,1.4),R(.6,1.4),R(.6,1.4),R(.6,1.4)]})}
+document.addEventListener('pointerdown',e=>{const t=e.target.closest('[data-k]');if(!t||e.button>0)return;e.preventDefault();dr={t,k:t.dataset.k,id:t.dataset.id,x:e.clientX,y:e.clientY,g:null,q:null}});
+addEventListener('pointermove',e=>{if(!dr)return;
+ if(!dr.g){if(Math.hypot(e.clientX-dr.x,e.clientY-dr.y)<7)return;const g=document.createElement('div');g.className='ghost';
+  g.innerHTML=dr.k=='fry'?`<img src="${heap(dr.id)}" alt="" style="width:100%">`:dr.t.querySelector('svg').outerHTML;if(dr.k!='fry')g.style.width='44px';document.body.append(g);dr.g=g}
+ const o=over(e.clientX,e.clientY),liq=dr.k=='sauce'||dr.k=='spice',w=dr.g.offsetWidth,h=dr.g.offsetHeight;
+ zone.classList.toggle('hot',o&&!liq);
+ dr.g.style.transform=o&&liq?`translate(${e.clientX-w/2}px,${e.clientY-h}px) rotate(180deg)`:`translate(${e.clientX-w/2}px,${e.clientY-h/2}px)`;
+ if(!liq)return;
+ const pt=toBox(e),on=o&&inL(pt);dr.on=on;dr.g.classList.toggle(dr.k=='sauce'?'squeeze':'shake',on);
+ if(!on)return;
+ if(!dr.q){if(dr.no)return;if(closedAt){say('العلبة مقفولة. افتحها الأول.',1);dr.no=1;return}if(!st.fries.length){say('اغرف بطاطس الأول.',1);dr.no=1;return}if(!canAdd(dr.k,dr.id)){dr.no=1;return}
+  save();if(dr.k=='sauce'){dr.q={id:dr.id,b:-9e9,pts:[]};st.sauces.push(dr.q);say(`بتعصر ${by(S,dr.id).n}… حرّك إيدك.`)}else{dr.q={id:dr.id,b:0,tp:[]};st.spices.push(dr.q);dr.iv=setInterval(emit,45);say(`بترش ${by(P,dr.id).n}…`)}kick()}
+ if(dr.k=='sauce'){const l=dr.q.pts.at(-1);if(!l||Math.hypot(pt[0]-l[0],pt[1]-l[1])>3)dr.q.pts.push(pt)}else{dr.pt=pt;emit()}
+});
+const end=e=>{if(!dr)return;const d=dr;dr=null;zone.classList.remove('hot');clearInterval(d.iv);
+ if(d.q){d.g?.remove();if(d.k=='sauce'&&d.q.pts.length<3){st.sauces.splice(st.sauces.indexOf(d.q),1);hist.pop()}nameIt();render();say(d.k=='sauce'?'حلو. تقدر تعصر تاني أو تجيب صوص تاني.':'تمام. رش تاني أو اقفل العلبة لما تخلص.');return}
+ if(d.g){d.g.remove();if(e.type=='pointerup'&&over(e.clientX,e.clientY)&&d.k=='fry')apply(d.k,d.id,d.t);else if(e.type=='pointerup'&&d.k=='fry')say('سيبها فوق العلبة.')}else if(e.type=='pointerup')apply(d.k,d.id,d.t)};
+addEventListener('pointerup',end);addEventListener('pointercancel',end);
+document.addEventListener('keydown',e=>{const t=e.target.closest?.('[data-k]');if(t&&(e.key=='Enter'||e.key==' ')){e.preventDefault();apply(t.dataset.k,t.dataset.id,t)}});
+
+/* screens */
+let timers=[];const later=(f,ms)=>timers.push(setTimeout(f,ms));const clearT=()=>{timers.forEach(clearTimeout);timers=[]};
+const show=s=>{$$('.scr>[data-s]').forEach(x=>x.classList.toggle('on',x.dataset.s==s));if(s=='build')kick()};
+$('#start').onclick=()=>show('build');
+$('#pay').onclick=()=>{if(!closedAt){closedAt=performance.now();render();kick();say('بنقفل العلبة…');later(()=>say('العلبة اتقفلت. ادفع لما تكون جاهز، أو افتحها لو نسيت حاجة.'),1500);return}$('#ptot').textContent=price()+' ج';$('#popts').hidden=false;$('#pw').hidden=true;$('#back').hidden=false;show('pay')};
+$('#back').onclick=()=>{clearT();$('#nfc').classList.remove('go');show('build')};
+const qr=n=>Array.from({length:n*n},(_,i)=>{const x=i%n,y=Math.floor(i/n),f=(a,b)=>x>=a&&x<a+7&&y>=b&&y<b+7,fi=(a,b)=>{const dx=x-a,dy=y-b;return dx==0||dx==6||dy==0||dy==6||(dx>1&&dx<5&&dy>1&&dy<5)};
+ if(f(0,0))return fi(0,0);if(f(n-7,0))return fi(n-7,0);if(f(0,n-7))return fi(0,n-7);return Math.random()<.45}).map(v=>`<i${v?'':' class="w"'}></i>`).join('');
+$$('#popts button').forEach(b=>b.onclick=()=>{const p=b.dataset.p,w=$('#pw');$('#popts').hidden=true;w.hidden=false;
+ if(p=='nfc'){w.innerHTML='<div class="spin"></div><b>قرّب الكارت أو الموبايل من الدايرة اللي تحت</b>';$('#nfc').classList.add('go');later(()=>{$('#nfc').classList.remove('go');paid()},2200)}
+ if(p=='qr'){w.innerHTML=`<b>امسح الكود من تطبيق البنك</b><div class="qr">${qr(21)}</div><span class="note">كود تجريبي</span>`;later(paid,3000)}
+ if(p=='wal'){w.innerHTML='<div class="spin"></div><b>بعتنالك طلب دفع على موبايلك</b><span class="note">أكّد من تطبيق المحفظة</span>';later(paid,2400)}});
+function paid(){$('#back').hidden=true;$('#pw').innerHTML='<div class="okc"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg></div><b>اتدفع. بنبدأ نقلي.</b>';later(prep,1100)}
+const STEPS=[['بنطلّع حصتك من الفريزر',4],['الميزان بيوزن الحصة',6],['القلي على 180 درجة',110],['تصفية وتتبيل',12],['الصوص بالجرام',6],['طباعة الاستيكر',4],['العلبة نازلة للشباك',5]];
+function prep(){show('prep');const ul=$('#steps');ul.innerHTML=STEPS.map(s=>`<li><i></i>${s[0]}</li>`).join('');
+ const tot=STEPS.reduce((a,s)=>a+s[1],0),speed=10000/tot;let t=0;
+ STEPS.forEach((s,i)=>{later(()=>{ul.children[i].className='now';if(i)ul.children[i-1].className='ok'},t*speed);t+=s[1]});
+ const t0=performance.now();const tick=()=>{const e=Math.min(1,(performance.now()-t0)/10000);$('#rg').style.strokeDashoffset=1-e;$('#cd').textContent=Math.round(tot*(1-e));if(e<1&&$('[data-s=prep]').classList.contains('on'))requestAnimationFrame(tick)};tick();
+ later(()=>{ul.lastChild.className='ok';done()},10000)}
+function done(){const n=nm?nm.n:'خلطتك';$('#snm').textContent=n;$('#sds').textContent=`قرمشة ${crunch()}/5 · حراقة ${heat()}/5 · تتاكل ${nm?nm.o:'سخنة'}`;
+ $('#sq').innerHTML=qr(9);$('#ono').textContent='طلب رقم '+Math.floor(R(100,999));$('#gift').hidden=true;
+ paint(performance.now()+9e4);$('#out').innerHTML=`<img src="${cv.toDataURL()}" alt="علبتك" style="width:150px">`;show('done');$('#slot').classList.add('open')}
+$('#again').onclick=()=>{clearT();closedAt=null;$('#slot').classList.remove('open');save();st=fresh();nm=null;render();say('علبة جديدة. اغرف من القلاية.');show('build')};
+$('#gb').onclick=()=>{const g=$('#gift');g.hidden=false;g.innerHTML=`كود الهدية<b>${Math.floor(R(1000,9999))}</b>صاحبك يستلم بيه علبة زي دي من أي مكنة. (تجريبي)`};
+$('#pinb').onclick=()=>{const v=$('#pin').value.trim();if(!/^\d{4}$/.test(v)){$('#pin').focus();$('#pin').placeholder='4 أرقام';return}
+ st={size:'l',fries:[scoop('crinkle',0),scoop('crinkle',1),scoop('classic',2),scoop('crinkle',3)],sauces:[sauce('cheddar'),sauce('ketchup')],spices:[spice('paprika')],ex:{st:1,pk:1,mx:0}};nm={n:'المموجة الدهبية',o:'قدام الماتش'};closedAt=performance.now()-5000;render();
+ $('#pw').innerHTML='';prep()};
+
+/* ---------- explainer ---------- */
+const PT=[
+ {id:'frz',x:60,y:250,w:170,h:115,l:'الفريزر -18°',c:'#0f2a3d'},
+ {id:'scl',x:60,y:180,w:170,h:55,l:'ميزان الحصة',c:'#1a1a1a'},
+ {id:'fry',x:250,y:170,w:170,h:110,l:'القلاية 180°',c:'#2a1606'},
+ {id:'sea',x:250,y:88,w:170,h:66,l:'التوابل',c:'#1a1a1a'},
+ {id:'box',x:440,y:256,w:140,h:52,l:'العلب والاستيكر',c:'#1a1a1a'},
+ {id:'sau',x:440,y:160,w:140,h:82,l:'تلاجة الصوصات',c:'#14202a'},
+ {id:'hat',x:440,y:320,w:140,h:45,l:'شباك التسليم',c:'#1a1a1a'},
+ {id:'ctl',x:60,y:34,w:520,h:40,l:'المخ: كنترولر + 4G + حساسات + AI',c:'#151515'},
+ {id:'exh',x:440,y:88,w:140,h:58,l:'شفط وفلتر',c:'#151515'},
+ {id:'oil',x:250,y:296,w:170,h:69,l:'خزان الزيت المستعمل',c:'#151515'}];
+const SC=[
+ {p:['frz','ctl'],at:[145,300],t:'الطلب وصل للمخ',x:'المكنة استلمت الطلب والدفع، والـ AI بعت الأمر للفريزر يطلّع حصتك. البطاطس متلّجة على -18 علشان تفضل فريش.'},
+ {p:['scl'],at:[145,207],t:'وزن الحصة',x:'الميزان بيوزن الحصة بالظبط حسب حجم العلبة، فكل علبة زي التانية ومفيش هدر.'},
+ {p:['fry'],at:[335,228],t:'القلي',x:'القلاية مقفولة على 175–185 درجة، من 90 لـ 145 ثانية حسب النوع. الحساس بيراقب حرارة الزيت وجودته طول الوقت.'},
+ {p:['sea'],at:[335,121],t:'التصفية والتتبيل',x:'البطاطس بتتصفى من الزيت، وتترش بالتوابل اللي اخترتها بالجرام وتتقلب علشان التتبيلة تتوزع.'},
+ {p:['box'],at:[510,282],t:'العلبة والاستيكر',x:'العلبة بتنزل من الموزع، والطابعة بتطبع اسم خلطتك وكود QR وتلزقه عليها.'},
+ {p:['sau'],at:[510,201],t:'الصوص',x:'المضخات بتحط الصوص اللي اخترته بالكمية المحسوبة من الأكياس المتبردة.'},
+ {p:['hat','ctl'],at:[510,342],t:'التسليم',x:'الكاميرا بتراجع العلبة، وشباك التسليم بيفتح. والمكنة بتبلّغ السيستم بالمخزون اللي فاضل.'}];
+const xs=$('#xs');
+xs.innerHTML=`<rect x="40" y="18" width="560" height="364" rx="26" fill="none" stroke="#333" stroke-width="2"/>`+PT.map(p=>`<g class="pt" id="p-${p.id}"><rect class="bx" x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="12" fill="${p.c}" stroke-width="2"/><text x="${p.x+p.w-12}" y="${p.y+22}" text-anchor="start" direction="rtl">${p.l}</text></g>`).join('')
+ +`<g opacity=".5"><path d="M260 266 q15-10 30 0t30 0t30 0t30 0t30 0" stroke="#ff8a00" stroke-width="3" fill="none"><animate attributeName="d" dur="1.4s" repeatCount="indefinite" values="M260 266 q15-10 30 0t30 0t30 0t30 0t30 0;M260 266 q15 10 30 0t30 0t30 0t30 0t30 0;M260 266 q15-10 30 0t30 0t30 0t30 0t30 0"/></path></g>`
+ +`<g id="por"><g transform="translate(-16 -16)"><rect x="4" y="2" width="7" height="30" rx="2"/><rect x="13" y="0" width="7" height="32" rx="2"/><rect x="22" y="4" width="7" height="28" rx="2"/></g></g>`;
+const por=$('#por'),pr=[...por.querySelectorAll('rect')];
+$('#segs').innerHTML=SC.map((s,i)=>`<button data-i="${i}" aria-label="${s.t}"><i><b></b></i></button>`).join('');
+let si=0,playing=false,st0=0,raf=null;const DUR=3800;
+function scene(i){si=i;const s=SC[i];$$('.pt').forEach(g=>g.classList.toggle('on',s.p.includes(g.id.slice(2))));
+ por.style.transform=`translate(${s.at[0]}px,${s.at[1]}px)`;pr.forEach(r=>r.setAttribute('fill',i<2?'#fff1c4':'#ffc93c'));
+ $('#ct').textContent=s.t;$('#cx').textContent=s.x;$$('.segs b').forEach((b,j)=>b.style.width=j<i?'100%':'0');st0=performance.now()}
+function loop(now){if(!playing)return;const e=(now-st0)/DUR;$$('.segs b')[si].style.width=Math.min(100,e*100)+'%';
+ const tot=(si*DUR+Math.min(e,1)*DUR)/1000;$('#tm').textContent=`0:${String(Math.floor(tot)).padStart(2,'0')}`;
+ if(e>=1){scene((si+1)%SC.length)}raf=requestAnimationFrame(loop)}
+function play(v){playing=v;$('#ppi').setAttribute('d',v?'M6 4h4v16H6zM14 4h4v16h-4z':'M7 4l13 8-13 8z');$('#pp').setAttribute('aria-label',v?'إيقاف':'تشغيل');if(v){st0=performance.now()-(parseFloat($$('.segs b')[si].style.width)||0)/100*DUR;raf=requestAnimationFrame(loop)}}
+$('#pp').onclick=()=>play(!playing);
+$$('.segs button').forEach(b=>b.onclick=()=>{scene(+b.dataset.i);if(!playing)play(true)});
+scene(0);
+
+/* ---------- refill map ---------- */
+const N=[['جامعة',90,80],['نادي',230,60],['مول',380,90],['مستشفى',520,70],['محطة مترو',110,220],['محطة بنزين',270,190],['شركة',440,220],['كمبوند',540,300]].map(([n,x,y])=>({n,x,y,s:R(55,100)}));
+const DP={x:300,y:330};
+const mp=$('#mp');
+mp.innerHTML=`<g stroke="#1c1c1c" stroke-width="1">${Array.from({length:12},(_,i)=>`<line x1="${i*55}" y1="0" x2="${i*55}" y2="380"/>`).join('')}${Array.from({length:8},(_,i)=>`<line x1="0" y1="${i*55}" x2="600" y2="${i*55}"/>`).join('')}</g>
+<path d="M0 150 Q150 120 300 160 T600 140" stroke="#222" stroke-width="14" fill="none"/><path d="M200 0 Q230 190 180 380" stroke="#1d1d1d" stroke-width="10" fill="none"/>
+<path id="route" d=""/>
+<g><rect x="${DP.x-26}" y="${DP.y-14}" width="52" height="28" rx="8" fill="#1c1c1c" stroke="#444"/><text x="${DP.x}" y="${DP.y+5}" text-anchor="middle">المخزن</text></g>
+${N.map((m,i)=>`<g id="n${i}"><circle cx="${m.x}" cy="${m.y}" r="14" fill="#111" stroke="#444" stroke-width="2"/><use href="#mark" x="${m.x-6}" y="${m.y-7}" width="12" height="14"/><text x="${m.x}" y="${m.y+32}" text-anchor="middle">${m.n}</text><rect x="${m.x-22}" y="${m.y+38}" width="44" height="5" rx="2.5" fill="#222"/><rect class="lv" x="${m.x-22}" y="${m.y+38}" width="44" height="5" rx="2.5" fill="#ffc93c"/></g>`).join('')}
+<g id="van"><rect x="-14" y="-9" width="28" height="18" rx="5" fill="#ffc93c"/><rect x="4" y="-6" width="8" height="7" rx="2" fill="#000"/></g>`;
+const van=$('#van'),route=$('#route');van.setAttribute('transform',`translate(${DP.x} ${DP.y})`);
+let mode='drain',rt=[],len=0,pos=0,vis=false;
+function draw(){N.forEach((m,i)=>{const g=$('#n'+i),l=g.querySelector('.lv');l.setAttribute('width',44*m.s/100);const low=m.s<35;l.setAttribute('fill',low?'#e5302a':'#ffc93c');g.querySelector('circle').setAttribute('stroke',low?'#e5302a':'#444')})}
+function step(){if(!vis)return;
+ if(mode=='drain'){N.forEach(m=>m.s=Math.max(4,m.s-R(0,2.4)));const low=N.filter(m=>m.s<35);$('#ms').textContent='المكن بتبيع… المخزون بيقل';
+  if(low.length>=3){mode='plan';let cur=DP,left=[...low];rt=[];while(left.length){left.sort((a,b)=>Math.hypot(a.x-cur.x,a.y-cur.y)-Math.hypot(b.x-cur.x,b.y-cur.y));cur=left.shift();rt.push(cur)}
+   route.setAttribute('d',`M${DP.x} ${DP.y} `+rt.map(m=>`L${m.x} ${m.y}`).join(' ')+` L${DP.x} ${DP.y}`);len=route.getTotalLength();pos=0;
+   $('#ms').textContent=`الـ AI رتّب خط سير لـ ${rt.length} مكن قبل ما تخلص`;setTimeout(()=>mode='drive',1500)}}
+ if(mode=='drive'){pos+=9;const p=route.getPointAtLength(Math.min(pos,len));van.setAttribute('transform',`translate(${p.x} ${p.y})`);$('#ms').textContent='الفني في الطريق بيملا المكن';
+  rt.forEach(m=>{if(Math.hypot(m.x-p.x,m.y-p.y)<10)m.s=100});if(pos>=len){mode='drain';route.setAttribute('d','');$('#ms').textContent='كل المكن اتملت'}}
+ draw()}
+draw();setInterval(step,90);
+
+/* ---------- packaging ---------- */
+$('#pk1').innerHTML=`<ellipse cx="150" cy="268" rx="90" ry="8" fill="#000" opacity=".7"/>`+boxSVG({size:'l',fries:[scoop('classic',0),scoop('classic',1),scoop('crinkle',2),scoop('classic',3)],sauces:[],spices:[],ex:{st:1,pk:1}},'', 'المموجة الدهبية').replace('<svg viewBox="0 0 220 250"','<svg x="25" y="10" width="250" height="262" viewBox="0 0 220 250"');
+
+/* ---------- calculator ---------- */
+const IN=[['n','عدد المكن في البداية',3],['mp','سعر المكنة (يورو)',18000],['fx','سعر اليورو (جنيه)',55],['sh','شحن وجمارك وتركيب %',35],['bd','علب في اليوم لكل مكنة',70],['av','متوسط سعر العلبة (ج)',75],['cg','تكلفة الخامات والعلبة (ج)',28],['rn','إيجار المكان شهرياً (ج)',8000],['ut','كهربا وإنترنت شهرياً (ج)',3000],['tc','مرتب الفني شهرياً (ج)',15000]];
+let saved={};try{saved=JSON.parse(localStorage.getItem('bm-c'))||{}}catch(e){}
+$('#inps').innerHTML=IN.map(([k,l,v])=>`<label>${l}<input type="number" inputmode="decimal" min="0" id="c-${k}" value="${saved[k]??v}"></label>`).join('');
+const fm=v=>Math.round(v).toLocaleString('en-US')+' ج';
+function calc(){const g=k=>+$('#c-'+k).value||0,v={};IN.forEach(([k])=>v[k]=g(k));try{localStorage.setItem('bm-c',JSON.stringify(v))}catch(e){}
+ const n=Math.max(1,v.n),mach=v.mp*v.fx*(1+v.sh/100),rev=v.bd*30*v.av,cogs=v.bd*30*v.cg,fee=rev*.02,tech=Math.ceil(n/8)*v.tc;
+ const per=rev-cogs-v.rn-v.ut-fee,profit=n*per-tech,opex=n*(cogs+v.rn+v.ut+fee)+tech,inv=n*mach+opex*2;
+ $('#rI').textContent=fm(inv);$('#ask').textContent=fm(inv);$('#rP').textContent=fm(profit);$('#rY').textContent=fm(profit*12);
+ $('#rB').textContent=profit>0?Math.ceil(inv/profit)+' شهر':'مش بتكسب';
+ const R2=[['المبيعات',n*rev,'#f4efe6'],['الخامات والعلب',n*cogs,'#ffc93c'],['الإيجار',n*v.rn,'#e5302a'],['كهربا وإنترنت',n*v.ut,'#9b958c'],['الفني',tech,'#c4441c'],['عمولة الدفع',n*fee,'#5c6064']],mx=Math.max(...R2.map(r=>r[1]),1);
+ $('#brk').innerHTML=R2.map(([l,x,c])=>`<div><span>${l}</span><i><b style="width:${x/mx*100}%;background:${c}"></b></i><span>${fm(x)}</span></div>`).join('')}
+$('#inps').addEventListener('input',calc);calc();
+
+/* ---------- reveal & visibility ---------- */
+if('IntersectionObserver' in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});$$('.rv').forEach(x=>io.observe(x));
+ const pio=new IntersectionObserver(es=>es.forEach(e=>{if(e.target.id=='xs')play(e.isIntersecting&&!matchMedia('(prefers-reduced-motion:reduce)').matches);else vis=e.isIntersecting}),{threshold:.3});pio.observe(xs);pio.observe(mp);
+}else{$$('.rv').forEach(x=>x.classList.add('in'));vis=true}
+}
+</script>
+</body>
+</html>
